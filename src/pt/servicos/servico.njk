@@ -146,6 +146,12 @@ eleventyComputed:
 
 <section class="cta-band">
   <div class="wrap">
+    <h2 class="h2 rv">Por setor<span class="pt">.</span></h2>
+    <div class="hero-ctas rv d1">{% for o in setores %}<a class="btn btn-ghost" href="/{{ o.slug }}">{{ o.name }} {{ AR | safe }}</a>{% endfor %}</div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="wrap">
     <h2 class="h2 rv">Outros serviços da Melo<span class="pt">.</span></h2>
     <div class="hero-ctas rv d1">{% for o in servicos %}{% if o.slug != svc.slug %}<a class="btn btn-ghost" href="/{{ o.slug }}">{{ o.name }} {{ AR | safe }}</a>{% endif %}{% endfor %}</div>
   </div>

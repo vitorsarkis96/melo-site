@@ -1,0 +1,140 @@
+---
+pagination:
+  data: setores
+  size: 1
+  alias: st
+permalink: "{{ st.slug }}.html"
+layout: layouts/v2.njk
+lang: pt
+singleLang: true
+isHome: false
+hasHero: true
+ogType: website
+eleventyComputed:
+  slug: "{{ st.slug }}"
+  metaTitle: "{{ st.metaTitle }}"
+  metaDescription: "{{ st.metaDescription }}"
+  ogImage: "{{ st.ogImage }}"
+---
+{%- set c = v2[lang] -%}
+{%- set AR = '<svg class="ar" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 6h10M7 2l4 4-4 4"/></svg>' -%}
+{%- set pageUrl = site.baseUrl + "/" + st.slug -%}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Service", "@id": pageUrl + "#servico", "name": "Comunicação corporativa para " + (st.name | lower), "serviceType": "Agência de comunicação corporativa: identidade visual, site institucional e vídeo", "description": st.metaDescription, "url": pageUrl, "provider": { "@id": site.baseUrl + "/#organizacao" }, "areaServed": [{ "@type": "Country", "name": "Brasil" }], "audience": { "@type": "BusinessAudience", "audienceType": st.publico | join(", ") } },
+    { "@type": "FAQPage", "@id": pageUrl + "#faq", "mainEntity": st.faq | faqPairs },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": site.baseUrl + "/" },
+      { "@type": "ListItem", "position": 2, "name": "Setores", "item": site.baseUrl + "/#servicos" },
+      { "@type": "ListItem", "position": 3, "name": st.name, "item": pageUrl }
+    ] }
+  ]
+} | dump | safe }}</script>
+
+<section class="hero case-hero svc-hero">
+  <div class="stage"><img class="on" src="{{ st.ogImage }}" alt="" fetchpriority="high"></div>
+  <div class="hero-in">
+    <div class="wrap hero-row">
+      <div class="hero-txt">
+        <span class="crumb fade"><a href="/">Agência de comunicação corporativa</a><span>/</span>{{ st.name }}</span>
+        <h1 class="h1 fade d1">{{ st.h1 }}<span class="pt">.</span></h1>
+        <p class="lead fade d2">{{ st.lead }}</p>
+        <div class="hero-ctas fade d3">
+          <a class="btn btn-gray" href="#contato">{{ c.nav.cta }} {{ AR | safe }}</a>
+          <a class="btn btn-ghost" href="#cases">Ver cases</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="meta-band">
+  <div class="wrap">
+    <div class="hero-meta rv">
+      <div><span class="mono">Setor</span><span>{{ st.name }}</span></div>
+      <div><span class="mono">Para quem</span><span>{{ st.publico | join(" · ") }}</span></div>
+      <div><span class="mono">Entregas</span><span>Marca, site, vídeo e comunicação institucional</span></div>
+      <div><span class="mono">Atendimento</span><span>São Paulo e todo o Brasil</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="bg-g">
+  <div class="wrap">
+    <section class="case-txt">
+      <span class="kicker rv">O problema</span>
+      <div class="right">
+        <h2 class="h2 rv d1">{{ st.dorTitulo }}</h2>
+        <div class="rv d2">{% for p in st.dor %}<p>{{ p }}</p>{% endfor %}</div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="case-txt">
+    <span class="kicker rv">Como trabalhamos</span>
+    <div class="right">
+      <h2 class="h2 rv d1">{{ st.regrasTitulo }}</h2>
+      <div class="rv d2">{% for p in st.regras %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+  </section>
+</div>
+
+<section class="sec bg-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">Serviços</span>
+      <div class="right">
+        <h2 class="h2 rv d1">O que fazemos para {{ st.name | lower }}<span class="pt">.</span></h2>
+        <p class="lead rv d2">Como agência de comunicação corporativa, cuidamos de marca, site e vídeo sob a mesma direção. Sem retrabalho entre fornecedores.</p>
+      </div>
+    </div>
+    <div class="proto rv">
+      {% for o in servicos %}<a class="proto-row" href="/{{ o.slug }}" style="text-decoration:none"><span class="n">{{ loop.index | pad2 }}</span><h3>{{ o.name }}</h3><p>{{ o.lead }}</p><span class="out">Conhecer o serviço →</span></a>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">Cases</span>
+      <div class="right"><h2 class="h2 rv d1">Projetos em {{ st.name | lower }}<span class="pt">.</span></h2></div>
+    </div>
+    <div class="idx-list rv" id="idxList">
+      {% for s in st.cases %}{% set hc = cases | findCase(s) %}{% if hc %}
+      <a class="idx-row" href="/{{ hc.slug }}" data-img="{{ hc.cardImage or hc.heroMedia.src }}"{% if hc.cardImagePosition %} data-pos="{{ hc.cardImagePosition }}"{% endif %}>
+        <span class="thumb"><img src="{{ hc.cardImage or hc.heroMedia.src }}" alt="" loading="lazy"{% if hc.cardImagePosition %} style="object-position:{{ hc.cardImagePosition }}"{% endif %}></span>
+        <span class="client">{{ hc.pt.heroTitleLine1 }}</span>
+        <span class="proj">{{ hc.pt.heroTitleLine2 | trim }}</span>
+        <span class="tags">{{ hc.pt.tags | join(' · ') }}</span>
+        <svg class="go" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 6h10M7 2l4 4-4 4"/></svg>
+      </a>{% endif %}{% endfor %}
+    </div>
+    <div class="idx-after rv"><a class="btn btn-ghost" href="/cases">{{ c.casesSec.all }} {{ AR | safe }}</a></div>
+  </div>
+  <div class="preview" id="preview" aria-hidden="true"><div class="crop"><i></i><i></i><i></i><i></i><span class="reg"></span><img id="previewImg" alt=""></div></div>
+</section>
+
+<section class="sec bg-g" id="faq">
+  <div class="wrap faq">
+    <div style="display:grid;gap:var(--stack);align-content:start">
+      <h2 class="h2 rv d1">Perguntas sobre {{ st.name | lower }}<span class="pt">.</span></h2>
+      {% if st.fontes.length %}<p class="mono rv d2" style="font-size:12px;color:var(--ink-3)">Fontes: {% for f in st.fontes %}<a href="{{ f[1] }}" target="_blank" rel="noopener nofollow" style="text-decoration:underline">{{ f[0] }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    </div>
+    <div class="faq-list rv d1">
+      {% for f in st.faq %}<details{% if loop.first %} open{% endif %}><summary><span>{{ f[0] }}</span><span class="pm"></span></summary><p>{{ f[1] }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "partials/v2-contact.njk" %}
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2 class="h2 rv">Outros setores<span class="pt">.</span></h2>
+    <div class="hero-ctas rv d1">{% for o in setores %}{% if o.slug != st.slug %}<a class="btn btn-ghost" href="/{{ o.slug }}">{{ o.name }} {{ AR | safe }}</a>{% endif %}{% endfor %}</div>
+  </div>
+</section>

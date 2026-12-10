@@ -133,7 +133,7 @@
         <li><a href="{{ (P + '/cases') | replace('//','/') }}">{{ c.nav.cases }}</a></li>
         <li><a href="https://www.youtube.com/watch?v={{ v2.reel }}" data-reel>{{ c.nav.reel }}</a></li>
         <li><a href="{{ home }}#faq">{{ c.nav.faq }}</a></li>
-        {% if lang == "pt" %}<li><a href="/conteudo">Conteúdo</a></li>{% endif %}
+        {% if lang == "pt" %}<li><a href="/conteudo">Conteúdo</a></li>{% for o in setores %}<li><a href="/{{ o.slug }}">{{ o.name }}</a></li>{% endfor %}{% endif %}
         <li><a href="{{ t.contactPath }}">{{ c.footer.contactPage }}</a></li>
         <li><a href="{{ altPath }}">{{ c.nav.english }}</a></li>
       </ul></div>
