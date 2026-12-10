@@ -5,7 +5,7 @@
     "services": "Serviços",
     "cases": "Todos os cases",
     "faq": "FAQ",
-    "cta": "Fale conosco",
+    "cta": "Agendar diagnóstico",
     "reel": "Showreel"
   },
   "hero": {
@@ -16,7 +16,7 @@
   "reelSec": {
     "title": "Toda empresa técnica fala dois idiomas",
     "lead": "O da operação, preciso e cheio de jargão. E o que o mercado entende. Empresas excelentes perdem contratos quando só falam o primeiro. A Melo faz a tradução.",
-    "cta": "Fale conosco",
+    "cta": "Agendar diagnóstico",
     "label": "Showreel",
     "watch": "Assistir"
   },
@@ -193,18 +193,18 @@
     }
   ],
   "contactSec": {
-    "title": "Direção antes da criação. Começa por aqui",
-    "lead": "Preencha e o nosso fundador entrará \nem contato. Vamos lá?",
+    "title": "Diagnóstico de comunicação em 30 minutos",
+    "lead": "Uma conversa com o fundador para entender onde a comunicação da sua empresa trava e o que resolver primeiro. Sem custo e sem compromisso.",
     "name": "Nome",
     "namePh": "Seu nome",
     "contact": "E-mail ou telefone",
     "contactPh": "voce@empresa.com.br",
-    "project": "Qual é o seu projeto?",
-    "projectPh": "Conte em poucas linhas.",
-    "note": "Respondemos pelo contato que você deixar.",
-    "send": "Enviar",
+    "project": "Qual é o desafio da sua empresa?",
+    "projectPh": "Ex.: a marca não acompanha o tamanho da empresa.",
+    "note": "Respondemos pelo contato que você deixar para marcar o horário.",
+    "send": "Agendar diagnóstico",
     "sending": "Enviando...",
-    "ok": "Recebido! Vamos responder em breve.",
+    "ok": "Recebido! Vamos te chamar para marcar o diagnóstico.",
     "err": "Não foi possível enviar agora. Tente pelo WhatsApp.",
     "errName": "Informe seu nome.",
     "errContact": "Informe um e-mail ou telefone válido.",
@@ -242,7 +242,7 @@
     "fronts": "Frentes",
     "year": "Ano",
     "next": "Próximo case",
-    "ctaTitle": "Do primeiro posicionamento à marca consolidada. Vamos conversar",
+    "ctaTitle": "Quer um resultado assim? Comece por um diagnóstico",
     "allCases": "Todos os cases"
   },
   "casesPage": {
@@ -274,8 +274,8 @@
     "ctaTitle": "Seu projeto pode ser o próximo"
   },
   "contactPage": {
-    "title": "Vamos conversar sobre a comunicação da sua empresa",
-    "lead": "Deixe seu contato e conte o projeto. Respondemos com uma direção, não com um orçamento genérico."
+    "title": "Agende um diagnóstico de comunicação",
+    "lead": "30 minutos com o fundador para mapear onde a comunicação da sua empresa trava e o que resolver primeiro. Sem custo e sem compromisso."
   },
   "meta": [
     {
