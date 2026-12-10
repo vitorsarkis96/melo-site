@@ -723,3 +723,6 @@ p:empty,.lead:empty,h3:empty{display:none}
 .art-body ul{list-style:disc;padding-left:1.3em}
 .art-body li{margin-bottom:var(--s-2)}
 .art-body li::marker{color:var(--orange)}
+
+.case-press{font-size:12px;color:var(--ink-3)}
+.case-press a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}

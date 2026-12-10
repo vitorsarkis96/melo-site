@@ -38,7 +38,7 @@
 
   <section class="case-txt">
     <span class="kicker rv">{{ c.casePage.approach }}</span>
-    <div class="right"><h2 class="h2 rv d1" data-e="case:{{ item.slug }}|{{ lang }}.approachHeading">{{ d.approachHeading }}</h2><div class="rv d2"><p data-e="case:{{ item.slug }}|{{ lang }}.approachDetail">{{ d.approachDetail }}</p></div></div>
+    <div class="right"><h2 class="h2 rv d1" data-e="case:{{ item.slug }}|{{ lang }}.approachHeading">{{ d.approachHeading }}</h2><div class="rv d2"><p data-e="case:{{ item.slug }}|{{ lang }}.approachDetail">{{ d.approachDetail }}</p>{% if item.press and item.press.length %}<p class="mono case-press">{{ "Na imprensa" if lang == "pt" else "In the press" }}: {% for pr in item.press %}<a href="{{ pr.url }}" target="_blank" rel="noopener">{{ pr.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}</div></div>
   </section>
 
   <div class="gal gal-end" data-gal="case:{{ item.slug }}|rowsAfterApproach">{% for r in item.rowsAfterApproach %}{{ row(r, name, "case:" + item.slug + "|rowsAfterApproach." + loop.index0) }}{% endfor %}</div>
