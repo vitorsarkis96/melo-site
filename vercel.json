@@ -5,6 +5,61 @@
   "outputDirectory": "_site",
   "redirects": [
     {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contato",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/conteudo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/conteudo",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/cases",
+      "permanent": true
+    },
+    {
+      "source": "/work/:path*",
+      "destination": "/cases",
+      "permanent": true
+    },
+    {
+      "source": "/blank(.*)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/termos-e-condicoes",
+      "destination": "/termos-e-condicoes",
+      "permanent": true
+    },
+    {
+      "source": "/en/politica-de-privacidade",
+      "destination": "/politica-de-privacidade",
+      "permanent": true
+    },
+    {
+      "source": "/en/politica-de-cookies",
+      "destination": "/politica-de-cookies",
+      "permanent": true
+    },
+    {
       "source": "/pt",
       "destination": "/",
       "permanent": true
