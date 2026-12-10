@@ -58,6 +58,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,300,0,0&icon_names=apartment,circle,devices,diamond,explore,groups,movie&display=block" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/css/v2.css?v={{ build.date }}" />
+<script>
+  /* Vercel Analytics: fila de eventos (precisa vir antes do script de insights) */
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  /* Eventos de contato: WhatsApp, e-mail e CTAs que levam ao formulário */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var dados = { pagina: location.pathname, botao: (a.textContent || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 60) };
+    if (href.indexOf('wa.me') > -1 || href.indexOf('whatsapp.com') > -1) va('event', { name: 'Clique WhatsApp', data: dados });
+    else if (href.indexOf('mailto:') === 0) va('event', { name: 'Clique Email', data: dados });
+    else if (href.indexOf('#contato') > -1 || /\/(contato|contact)$/.test(href)) va('event', { name: 'Clique CTA Contato', data: dados });
+  }, true);
+</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script>
   window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };

@@ -98,7 +98,7 @@
       const nome=form.nome.value.trim(),cont=form.contato.value.trim();
       const ok=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(cont)||cont.replace(/\D/g,'').length>=10;
       form.nome.setAttribute('aria-invalid',!nome);form.contato.setAttribute('aria-invalid',!!nome&&!ok);
-      if(!nome||!ok){note.textContent=!nome?msg.errName:msg.errContact;note.style.color='var(--orange)';(nome?form.contato:form.nome).focus();return}
+      if(!nome||!ok){window.va&&va('event',{name:'Formulario Invalido',data:{pagina:location.pathname,campo:!nome?'nome':'contato'}});note.textContent=!nome?msg.errName:msg.errContact;note.style.color='var(--orange)';(nome?form.contato:form.nome).focus();return}
       const btn=form.querySelector('button[type=submit]');
       if(form._gotcha&&form._gotcha.value)return;
       note.style.color='';note.textContent=msg.sending||'';if(btn)btn.disabled=true;
@@ -106,7 +106,8 @@
         const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
         if(!r.ok)throw 0;
         form.reset();note.textContent=msg.ok||'';
-      }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)'}
+        window.va&&va('event',{name:'Formulario Enviado',data:{pagina:location.pathname}});
+      }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)';window.va&&va('event',{name:'Formulario Erro',data:{pagina:location.pathname}})}
       if(btn)btn.disabled=false;
     });
     $$('#briefForm input,#briefForm textarea').forEach(i=>i.addEventListener('input',()=>i.removeAttribute('aria-invalid')));
