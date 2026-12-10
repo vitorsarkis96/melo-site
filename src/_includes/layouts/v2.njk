@@ -7,6 +7,7 @@
 {%- set sl = slug or "" -%}
 {%- set altSlug = (sl | replace("contato", "contact")) if lang == "pt" else (sl | replace("contact", "contato")) -%}
 {%- set altPath = (altPathPrefix + "/" + (altSlug or "")) | replace("//", "/") -%}
+{%- if singleLang and lang == "pt" %}{% set altPath = "/en/" %}{% endif -%}
 {%- set canonicalUrl = site.baseUrl + currentPath -%}
 {%- set enUrl = site.baseUrl + (("/en/" + (sl | replace("contato", "contact"))) | replace("//", "/")) -%}
 {%- set ptUrl = site.baseUrl + (("/" + (sl | replace("contact", "contato"))) | replace("//", "/")) -%}
@@ -90,7 +91,7 @@
       <li class="dd">
         <button aria-expanded="false">{{ c.nav.services }} <svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 4l3 3 3-3"/></svg></button>
         <div class="drop">
-          {% for s in c.services %}<a href="{{ '#servicos' if isHome else home + '#servicos' }}" data-tab="{{ loop.index0 }}"><b>{{ s.t }}</b><span>{{ s.s }}</span></a>{% endfor %}
+          {% for s in c.services %}{% set sp = (servicos | svcFor(s.key)) if lang == "pt" else null %}<a href="{{ ('/' + sp.slug) if sp else ('#servicos' if isHome else home + '#servicos') }}"{% if not sp %} data-tab="{{ loop.index0 }}"{% endif %}><b>{{ s.t }}</b><span>{{ s.s }}</span></a>{% endfor %}
         </div>
       </li>
       <li><a href="{{ (P + '/cases') | replace('//','/') }}"{{ ' class="cur"' | safe if navActive == 'cases' }}>{{ c.nav.cases }}</a></li>
@@ -126,7 +127,7 @@
         <img src="/assets/icons/logo-melo.svg" alt="Melo" width="96" height="24">
         <p><span data-e="{{ lang }}|footer.about">{{ c.footer.about }}</span></p>
       </div>
-      <div><h4>{{ c.footer.services }}</h4><ul>{% for s in c.services %}<li><a href="{{ home }}#servicos" data-tab="{{ loop.index0 }}">{{ s.t }}</a></li>{% endfor %}</ul></div>
+      <div><h4>{{ c.footer.services }}</h4><ul>{% for s in c.services %}{% set sp = (servicos | svcFor(s.key)) if lang == "pt" else null %}<li><a href="{{ ('/' + sp.slug) if sp else (home + '#servicos') }}"{% if not sp %} data-tab="{{ loop.index0 }}"{% endif %}>{{ s.t }}</a></li>{% endfor %}</ul></div>
       <div><h4>{{ c.footer.melo }}</h4><ul>
         <li><a href="{{ (P + '/cases') | replace('//','/') }}">{{ c.nav.cases }}</a></li>
         <li><a href="https://www.youtube.com/watch?v={{ v2.reel }}" data-reel>{{ c.nav.reel }}</a></li>

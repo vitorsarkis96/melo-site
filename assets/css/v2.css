@@ -697,3 +697,9 @@ p:empty,.lead:empty,h3:empty{display:none}
 .gal-text{display:grid;grid-template-columns:.42fr .58fr;gap:var(--s-5);padding:var(--s-7) 0;align-items:start}
 .gal-text p{color:var(--ink-2);line-height:1.65;font-size:17px}
 @media(max-width:900px){.gal-text{grid-template-columns:1fr}}
+
+/* ---------- páginas de serviço + títulos sem palavra sozinha na última linha ---------- */
+.h1,.h2,.h3{text-wrap:balance}
+.svc-hero .h1{max-width:20ch;font-size:clamp(32px,3.6vw,54px)}
+.svc-hero .lead{max-width:56ch}
+.sec-head .right .lead+.lead{margin-top:0}

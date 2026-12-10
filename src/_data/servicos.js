@@ -1,0 +1,122 @@
+// Páginas de serviço (SEO): uma página por serviço que o comprador pesquisa no Google.
+// Cada uma vira /<slug> (ex.: /identidade-visual). Só em português por enquanto.
+// homeKey liga a página ao serviço equivalente da home (menu, rodapé e abas).
+module.exports = [
+  {
+    slug: "identidade-visual",
+    homeKey: "marca",
+    name: "Identidade visual",
+    metaTitle: "Criação de identidade visual para empresas em São Paulo | Melo Creative",
+    metaDescription:
+      "Criação de identidade visual, rebranding e manual de marca para empresas B2B e técnicas. Estratégia antes do logo, sistema completo para o time aplicar. Agência em São Paulo, atendimento em todo o Brasil.",
+    ogImage: "/assets/img/cases/mev-hero-folder.jpg",
+    kicker: "Marca e identidade",
+    h1: "Identidade visual para empresas que entregam mais do que aparentam",
+    lead:
+      "Criamos marcas para empresas técnicas: o logo, o sistema visual e o jeito de falar que fazem o mercado perceber o tamanho real do que você entrega.",
+    setores: ["Saúde", "Tecnologia", "Direito", "Engenharia", "Energia", "Educação", "Indústria"],
+    dorTitulo: "Quando a marca não acompanha a empresa",
+    dor: [
+      "A empresa cresceu, ganhou clientes maiores, mas a marca ainda é a do começo. Na reunião, o material parece menor do que a proposta.",
+      "Cada pessoa aplica o logo de um jeito, o site não conversa com a apresentação e ninguém sabe qual versão é a oficial.",
+      "Uma identidade visual bem feita resolve isso: dá coerência, sobe a percepção de valor e facilita a venda.",
+    ],
+    entregasTitulo: "O que entregamos",
+    entregas: [
+      "Diagnóstico de percepção e posicionamento",
+      "Logotipo e assinatura visual",
+      "Paleta de cores e tipografia",
+      "Grafismos, ícones e estilo de imagem",
+      "Identidade verbal e tom de voz",
+      "Manual de marca para o time aplicar",
+      "Aplicações: papelaria, apresentação, redes e sinalização",
+      "Rebranding de marcas existentes",
+    ],
+    cases: ["mev", "khs", "ekoenergy", "redcap", "rm-telecom", "aromatici"],
+    faq: [
+      ["Quanto tempo leva para criar uma identidade visual?", "Depende do escopo. Uma identidade completa, com estratégia, logo, sistema visual e manual, costuma levar de 6 a 10 semanas. Rebranding de marca existente pode ser mais rápido."],
+      ["Vocês fazem só o logo?", "Não trabalhamos com logo isolado. Logo sem sistema vira problema na primeira aplicação. Entregamos a identidade completa, com regras para o seu time usar no dia a dia."],
+      ["Qual a diferença entre identidade visual e branding?", "Branding é a gestão de como a empresa é percebida. A identidade visual é a parte que se vê: logo, cores, tipografia e estilo. Na Melo, a identidade sempre nasce de uma direção estratégica, nunca o contrário."],
+      ["Quanto custa uma identidade visual?", "Cada projeto é sob medida e o valor depende do escopo. Fazemos um diagnóstico antes da proposta, para você investir no que de fato resolve."],
+      ["Atendem empresas fora de São Paulo?", "Sim. Estamos na Liberdade, em São Paulo, e atendemos remotamente empresas em todo o Brasil e no exterior."],
+    ],
+  },
+  {
+    slug: "video-institucional",
+    homeKey: "audiovisual",
+    name: "Vídeo institucional",
+    metaTitle: "Produtora de vídeo institucional em São Paulo | Melo Creative",
+    metaDescription:
+      "Vídeo institucional, manifesto e vídeo de produto para empresas: roteiro, captação, motion design e edição sob a mesma direção. Para explicar o que é complexo em poucos minutos. São Paulo e todo o Brasil.",
+    ogImage: "/assets/img/cases/brain4care_dublin.png",
+    kicker: "Audiovisual",
+    h1: "Vídeo institucional que explica o complexo em poucos minutos",
+    lead:
+      "Roteiro, captação, motion design e edição sob a mesma direção que pensa a sua marca. Para a sua empresa ser entendida por cliente, investidor e time.",
+    setores: ["Saúde", "Tecnologia", "Educação", "Indústria", "Varejo", "Terceiro setor"],
+    dorTitulo: "Quando ninguém entende o que a empresa faz",
+    dor: [
+      "O produto é bom, mas explicar leva uma reunião inteira. O time comercial repete a mesma história, cada um de um jeito.",
+      "O vídeo que existe ficou datado, ou foi feito por uma produtora que filmou bonito sem entender o negócio.",
+      "Um vídeo institucional bem dirigido vira ferramenta de venda, de recrutamento e de cultura: a mesma mensagem, contada do mesmo jeito, para todo mundo.",
+    ],
+    entregasTitulo: "O que entregamos",
+    entregas: [
+      "Roteiro a partir da estratégia de marca",
+      "Vídeo institucional e manifesto",
+      "Vídeo de produto e explicativo",
+      "Captação com equipe e estúdio próprios",
+      "Motion design e animação",
+      "Edição, trilha e finalização",
+      "Cortes para redes, eventos e vendas",
+      "Cobertura de eventos e conteúdo recorrente",
+    ],
+    cases: ["brain4care", "syn", "honda-mackenzie", "fakiani"],
+    faq: [
+      ["Quanto tempo leva para produzir um vídeo institucional?", "Em média de 3 a 6 semanas, do roteiro à entrega final. Projetos com animação mais complexa ou várias diárias de captação podem levar mais."],
+      ["Vocês têm estúdio?", "Sim. Temos estúdio de gravação próprio em São Paulo, na Av. Queiroz Filho, e equipe interna de captação, motion e edição."],
+      ["Vocês escrevem o roteiro?", "Sim. O roteiro é a parte mais importante. Partimos do que a empresa precisa comunicar e de quem vai assistir, e só depois decidimos formato e estética."],
+      ["Quanto custa um vídeo institucional?", "Depende de duração, diárias de captação, locações e animação. Cada projeto é sob medida, com diagnóstico antes da proposta."],
+      ["Fazem vídeo para uso interno?", "Sim. Manifesto de cultura, onboarding e campanhas internas são parte do nosso trabalho. Para a SYN, braço da Cyrela, transformamos a cultura em um manifesto em vídeo."],
+    ],
+  },
+  {
+    slug: "site-institucional",
+    homeKey: "digital",
+    name: "Site institucional",
+    metaTitle: "Criação de site institucional para empresas | Melo Creative",
+    metaDescription:
+      "Criação de site institucional e landing page para empresas B2B: estratégia, design, desenvolvimento, SEO e integração com CRM. Sites rápidos, que o seu time consegue manter. São Paulo e todo o Brasil.",
+    ogImage: "/assets/img/cases/4RESEARCH_BILLBOARDRUA.jpg",
+    kicker: "Sites e sistemas",
+    h1: "Site institucional feito para gerar conversa, não só para existir",
+    lead:
+      "Estratégia, design e desenvolvimento de sites e landing pages para empresas B2B. Rápidos, encontráveis no Google e fáceis de manter pelo seu time.",
+    setores: ["Saúde", "Tecnologia", "Direito", "Engenharia", "Educação", "Indústria"],
+    dorTitulo: "Quando o site é só um cartão de visita",
+    dor: [
+      "O site está no ar, mas ninguém chega nele pelo Google e quem chega não sabe o que fazer depois.",
+      "Qualquer alteração depende de um fornecedor, demora semanas, e o conteúdo envelhece.",
+      "Um site institucional bem construído explica o que a empresa faz, prova com casos reais e leva o visitante certo até uma conversa.",
+    ],
+    entregasTitulo: "O que entregamos",
+    entregas: [
+      "Arquitetura de conteúdo e copy",
+      "Design de interface (UI/UX)",
+      "Desenvolvimento rápido e responsivo",
+      "SEO técnico e otimização para buscadores de IA",
+      "Landing pages de campanha",
+      "Integração com HubSpot e CRM",
+      "Painel para editar textos sem depender de nós",
+      "Manutenção e evolução contínua",
+    ],
+    cases: ["skintec", "khs", "4research", "rondon", "aromatici", "gallianos-appendi"],
+    faq: [
+      ["Quanto tempo leva para criar um site institucional?", "Um site institucional completo costuma levar de 4 a 8 semanas, do conteúdo à publicação. Landing pages podem ficar prontas em 2 semanas."],
+      ["Vocês escrevem os textos do site?", "Sim. Texto é metade do site. Escrevemos a partir do posicionamento da empresa e das buscas que os seus clientes fazem."],
+      ["O site vem com SEO?", "Sim. Entregamos SEO técnico, dados estruturados, sitemap e configuração para buscadores de IA, como ChatGPT e Perplexity."],
+      ["Vou conseguir editar o site depois?", "Sim. Entregamos um painel para o seu time editar textos e imagens sem depender de programador."],
+      ["Quanto custa um site institucional?", "Depende do número de páginas, integrações e conteúdo. Cada projeto é sob medida, com diagnóstico antes da proposta."],
+    ],
+  },
+];

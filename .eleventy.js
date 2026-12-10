@@ -35,6 +35,8 @@ module.exports = function (eleventyConfig) {
     return list[(i + 1) % list.length];
   });
   eleventyConfig.addFilter("caseIndex", (cases, slug) => (cases || []).findIndex((c) => c.slug === slug) + 1);
+  // Página de serviço (src/_data/servicos.js) ligada a uma aba de serviço da home.
+  eleventyConfig.addFilter("svcFor", (list, key) => (list || []).find((s) => s.homeKey === key));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
 
   eleventyConfig.addFilter("findCase", function (cases, slug) {

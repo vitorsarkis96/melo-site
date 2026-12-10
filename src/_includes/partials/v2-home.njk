@@ -74,7 +74,7 @@
         <div class="doc">
           {% set si0 = loop.index0 %}<div class="doc-top"><h3 class="h3"><span data-e="{{ lang }}|services.{{ loop.index0 }}.t">{{ s.t }}</span><span class="pt">.</span></h3><p><span data-e="{{ lang }}|services.{{ loop.index0 }}.d">{{ s.d }}</span></p></div>
           <ul class="deliv">{% for x in s.l %}<li data-item="{{ lang }}|services.{{ si0 }}.l.{{ loop.index0 }}"><span data-e="{{ lang }}|services.{{ si0 }}.l.{{ loop.index0 }}">{{ x }}</span></li>{% endfor %}</ul>
-          <div><a class="btn btn-gray" href="#contato"><span data-e="{{ lang }}|servicesSec.talk">{{ c.servicesSec.talk }}</span> {{ AR | safe }}</a></div>
+          {% set sp = (servicos | svcFor(s.key)) if lang == "pt" else null %}<div class="hero-ctas" style="margin-top:0"><a class="btn btn-gray" href="#contato"><span data-e="{{ lang }}|servicesSec.talk">{{ c.servicesSec.talk }}</span> {{ AR | safe }}</a>{% if sp %}<a class="btn btn-ghost" href="/{{ sp.slug }}">Conhecer o serviço</a>{% endif %}</div>
         </div>
         <div class="pic">
           <div class="crop"><i></i><i></i><i></i><i></i><span class="reg"></span><img data-img="geral|serviceImages.{{ s.key }}.img" src="{{ si.img }}" alt="{{ si.name }}" loading="lazy"{% if si.pos %} style="object-position:{{ si.pos }}"{% endif %}></div>

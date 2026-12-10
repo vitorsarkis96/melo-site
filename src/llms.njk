@@ -24,7 +24,11 @@ Melo (also known as Melo Creative) works with B2B and technical companies that a
 {% endfor %}{% for f in v2.pt.faq %}### {{ f[0] }}
 {{ f[1] }}
 
-{% endfor %}## Case studies
+{% endfor %}## Service pages / Páginas de serviço (Portuguese)
+
+{% for s in servicos %}- [{{ s.name }}]({{ site.baseUrl }}/{{ s.slug }}): {{ s.metaDescription }}
+{% endfor %}
+## Case studies
 
 {% for c in cases %}- [{{ c.en.heroTitleLine1 | trim | safe }}: {{ c.en.heroTitleLine2 | trim | safe }}]({{ site.baseUrl }}/en/{{ c.slug }}): {{ c.en.cardDesc | safe }} (Portuguese: {{ site.baseUrl }}/{{ c.slug }})
 {% endfor %}
