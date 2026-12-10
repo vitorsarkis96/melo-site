@@ -56,7 +56,7 @@ eleventyComputed:
       <div><span class="mono">Serviço</span><span>{{ svc.kicker }}</span></div>
       <div><span class="mono">Setores</span><span>{{ svc.setores | join(" · ") }}</span></div>
       <div><span class="mono">Atendimento</span><span>São Paulo e todo o Brasil</span></div>
-      <div><span class="mono">Investimento</span><span>Sob medida, com diagnóstico antes da proposta</span></div>
+      {% set guia = artigos | selectattr("servico") | list %}{% set g = null %}{% for a in artigos %}{% if a.servico == svc.slug %}{% set g = a %}{% endif %}{% endfor %}<div><span class="mono">Investimento</span><span>Sob medida, com diagnóstico antes da proposta{% if g %}. <a href="/conteudo/{{ g.slug }}" style="text-decoration:underline;text-underline-offset:3px">Veja faixas de mercado</a>{% endif %}</span></div>
     </div>
   </div>
 </div>

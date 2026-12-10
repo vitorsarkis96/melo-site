@@ -1,0 +1,21 @@
+---
+permalink: "conteudo.html"
+layout: layouts/v2.njk
+lang: pt
+singleLang: true
+isHome: false
+hasHero: false
+ogType: website
+slug: conteudo
+metaTitle: "Conteúdo | Quanto custa marca, vídeo e site para empresas | Melo Creative"
+metaDescription: "Guias da Melo sobre quanto custa identidade visual, vídeo institucional e site institucional em 2026, com faixas de mercado e o que exigir na proposta."
+ogImage: "/assets/img/cases/mev-hero-folder.jpg"
+---
+<section class="case-hero-header art-head">
+  <h1>Conteúdo</h1>
+  <p class="lead">Guias diretos para quem vai contratar marca, vídeo ou site: faixas de preço de mercado, o que muda o valor e o que exigir na proposta.</p>
+</section>
+<div class="legal-content art-list">
+  {% for a in artigos %}<a class="art-card" href="/conteudo/{{ a.slug }}"><h2>{{ a.titulo }}</h2><p>{{ a.resumo }}</p><span class="mono">Ler guia →</span></a>{% endfor %}
+</div>
+{% include "partials/v2-contact.njk" %}

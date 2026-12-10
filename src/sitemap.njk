@@ -67,6 +67,20 @@ eleventyExcludeFromCollections: true
     <priority>0.9</priority>
   </url>
 {% endfor %}
+  <url>
+    <loc>{{ site.baseUrl }}/conteudo</loc>
+    <lastmod>{{ build.date }}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+{% for a in artigos %}
+  <url>
+    <loc>{{ site.baseUrl }}/conteudo/{{ a.slug }}</loc>
+    <lastmod>{{ a.data }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{% endfor %}
 {% for c in cases %}
   <url>
     <loc>{{ site.baseUrl }}/{{ c.slug }}</loc>

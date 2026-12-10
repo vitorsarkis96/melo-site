@@ -703,3 +703,23 @@ p:empty,.lead:empty,h3:empty{display:none}
 .svc-hero .h1{max-width:20ch;font-size:clamp(32px,3.6vw,54px)}
 .svc-hero .lead{max-width:56ch}
 .sec-head .right .lead+.lead{margin-top:0}
+
+/* ---------- artigos (/conteudo) ---------- */
+.art-head{display:grid;gap:var(--s-4)}
+.art-head .lead{color:var(--ink-2);max-width:60ch}
+.art-crumb{font-size:12px;color:var(--ink-3)}
+.art-crumb a{text-decoration:underline;text-underline-offset:3px}
+.art-body h3{color:var(--ink);font-weight:500;font-size:17px;margin:var(--s-5) 0 var(--s-2)}
+.art-body table{width:100%;border-collapse:collapse;margin:0 0 var(--s-5);font-size:15px}
+.art-body th,.art-body td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.art-body th{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--ink-3)}
+.art-body td:last-child{white-space:nowrap;color:var(--ink)}
+@media(max-width:600px){.art-body td:last-child{white-space:normal}}
+.art-fontes{font-size:14px}
+.art-list{display:grid;gap:var(--s-4)}
+.art-card{display:grid;gap:var(--s-2);padding:var(--s-5) 0;border-bottom:1px solid var(--line);text-decoration:none!important}
+.art-card h2{margin:0!important}
+.art-card:hover h2{color:var(--orange)}
+.art-body ul{list-style:disc;padding-left:1.3em}
+.art-body li{margin-bottom:var(--s-2)}
+.art-body li::marker{color:var(--orange)}
