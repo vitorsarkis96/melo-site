@@ -6,9 +6,9 @@ module.exports = [
     slug: "identidade-visual",
     homeKey: "marca",
     name: "Identidade visual",
-    metaTitle: "Criação de identidade visual para empresas em São Paulo | Melo Creative",
+    metaTitle: "Identidade visual para empresas em São Paulo | Melo Creative",
     metaDescription:
-      "Criação de identidade visual, rebranding e manual de marca para empresas B2B e técnicas. Estratégia antes do logo, sistema completo para o time aplicar. Agência em São Paulo, atendimento em todo o Brasil.",
+      "Criação de identidade visual e rebranding para empresas B2B e técnicas. Estratégia antes do logo e manual para o time aplicar. Agência em São Paulo.",
     ogImage: "/assets/img/cases/mev-hero-folder.jpg",
     kicker: "Marca e identidade",
     h1: "Identidade visual para empresas que entregam mais do que aparentam",
@@ -47,7 +47,7 @@ module.exports = [
     name: "Vídeo institucional",
     metaTitle: "Produtora de vídeo institucional em São Paulo | Melo Creative",
     metaDescription:
-      "Vídeo institucional, manifesto e vídeo de produto para empresas: roteiro, captação, motion design e edição sob a mesma direção. Para explicar o que é complexo em poucos minutos. São Paulo e todo o Brasil.",
+      "Vídeo institucional, manifesto e vídeo de produto para empresas: roteiro, captação, motion e edição. Estúdio próprio em São Paulo, atendimento em todo o Brasil.",
     ogImage: "/assets/img/cases/brain4care_dublin.png",
     kicker: "Audiovisual",
     h1: "Vídeo institucional que explica o complexo em poucos minutos",
@@ -86,7 +86,7 @@ module.exports = [
     name: "Site institucional",
     metaTitle: "Criação de site institucional para empresas | Melo Creative",
     metaDescription:
-      "Criação de site institucional e landing page para empresas B2B: estratégia, design, desenvolvimento, SEO e integração com CRM. Sites rápidos, que o seu time consegue manter. São Paulo e todo o Brasil.",
+      "Site institucional e landing page para empresas B2B: estratégia, design, SEO e integração com CRM. Sites rápidos, que o seu time consegue editar.",
     ogImage: "/assets/img/cases/4RESEARCH_BILLBOARDRUA.jpg",
     kicker: "Sites e sistemas",
     h1: "Site institucional feito para gerar conversa, não só para existir",

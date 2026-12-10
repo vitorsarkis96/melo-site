@@ -7,7 +7,7 @@ module.exports = [
     servico: "identidade-visual",
     data: "2026-12-10",
     titulo: "Quanto custa uma identidade visual em 2026?",
-    metaTitle: "Quanto custa uma identidade visual em 2026? Faixas de preço e o que muda o valor | Melo",
+    metaTitle: "Quanto custa uma identidade visual em 2026? | Melo",
     metaDescription:
       "Faixas de preço de identidade visual no Brasil em 2026, do freelancer à agência, o que faz o valor subir e o que exigir na proposta antes de contratar.",
     resumo:
@@ -73,7 +73,7 @@ module.exports = [
     servico: "video-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um vídeo institucional em 2026?",
-    metaTitle: "Quanto custa um vídeo institucional em 2026? Faixas de preço e o que muda o valor | Melo",
+    metaTitle: "Quanto custa um vídeo institucional em 2026? | Melo",
     metaDescription:
       "Faixas de preço de vídeo institucional no Brasil em 2026, o que encarece a produção (roteiro, locações, motion) e o que exigir da produtora antes de fechar.",
     resumo:
@@ -138,7 +138,7 @@ module.exports = [
     servico: "site-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um site institucional em 2026?",
-    metaTitle: "Quanto custa um site institucional em 2026? Faixas de preço e o que muda o valor | Melo",
+    metaTitle: "Quanto custa um site institucional em 2026? | Melo",
     metaDescription:
       "Faixas de preço de site institucional no Brasil em 2026, do freelancer à agência, custos recorrentes e o que exigir na proposta para o site gerar conversa.",
     resumo:
