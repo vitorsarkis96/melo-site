@@ -59,6 +59,6 @@
 <section class="cta-band">
   <div class="wrap">
     <h2 class="h2 rv"><span data-e="{{ lang }}|casePage.ctaTitle">{{ c.casePage.ctaTitle }}</span><span class="pt">.</span></h2>
-    <div class="hero-ctas rv d1"><a class="btn btn-gray" href="{{ t.contactPath }}">{{ c.nav.cta }} {{ AR | safe }}</a><a class="btn btn-ghost" href="{{ (P + '/cases') | replace('//','/') }}">{{ c.casePage.allCases }}</a></div>
+    <div class="hero-ctas rv d1"><a class="btn btn-gray" href="{{ t.contactPath }}">{{ c.nav.cta }} {{ AR | safe }}</a>{% if lang == "pt" %}{% set svcMap = { "marca": "identidade-visual", "sites-sistemas": "site-institucional", "audiovisual": "video-institucional" } %}{% for k in item.dataService %}{% set sp = servicos | svcFor(({ "marca": "marca", "sites-sistemas": "digital", "audiovisual": "audiovisual" })[k]) %}{% if sp %}<a class="btn btn-ghost" href="/{{ sp.slug }}">{{ sp.name }}</a>{% endif %}{% endfor %}{% endif %}<a class="btn btn-ghost" href="{{ (P + '/cases') | replace('//','/') }}">{{ c.casePage.allCases }}</a></div>
   </div>
 </section>
