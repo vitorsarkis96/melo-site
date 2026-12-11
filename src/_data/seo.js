@@ -40,7 +40,7 @@ const txt = {
   },
 };
 
-const sameAs = [site.instagram, site.linkedin, geral.social.facebook, geral.social.linktree, geral.social.upwork, geral.social.maps].filter(Boolean);
+const sameAs = [site.instagram, site.linkedin, geral.social.facebook, geral.social.linktree, geral.social.upwork, geral.social.maps].concat(["https://www.goodfirms.co/company/melo-creative","https://clutch.co/profile/melo-creative"]).filter(Boolean);
 
 function org(lang) {
   const t = txt[lang] || txt.pt;
