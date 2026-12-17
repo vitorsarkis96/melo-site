@@ -3,6 +3,125 @@
 // cada projeto passa por diagnóstico antes da proposta.
 module.exports = [
   {
+    slug: "endomarketing",
+    servico: "video-institucional",
+    data: "2026-12-17",
+    titulo: "Endomarketing: o que é, ações que funcionam e quanto custa em 2026",
+    metaTitle: "Endomarketing: o que é, ações e quanto custa em 2026 | Melo",
+    metaDescription:
+      "O que é endomarketing, a diferença para comunicação interna, 8 ações que funcionam e quanto custa montar um programa no Brasil em 2026, componente por componente.",
+    resumo:
+      "Endomarketing é tratar o colaborador como o primeiro público da marca. Não existe tabela pública de preço: o custo é a soma de plataforma, produção e gestão, e vai de algumas centenas de reais por mês a programas de cinco dígitos.",
+    corpo: `
+<p>Toda empresa diz que as pessoas são o seu maior ativo. Poucas comunicam com elas com o mesmo cuidado com que comunicam com o cliente. O resultado aparece em números: segundo o relatório State of the Global Workplace 2026, da Gallup, só 20% dos trabalhadores no mundo se dizem engajados, o menor nível desde 2020. A própria Gallup estima o custo da falta de engajamento em US$ 10 trilhões de produtividade perdida, cerca de 9% do PIB global.</p>
+<p>O Brasil está acima da média: 32% dos trabalhadores brasileiros estão engajados, contra 31% nos Estados Unidos. É uma boa notícia e, ao mesmo tempo, o retrato de que dois em cada três ainda não estão. Este guia explica o que é endomarketing, quais ações funcionam e quanto custa estruturar um programa em 2026.</p>
+
+<h2>Resposta rápida</h2>
+<ul>
+  <li><strong>O que é:</strong> o conjunto de ações que comunica a marca, a cultura e a estratégia para dentro da empresa, com a mesma intenção do marketing externo.</li>
+  <li><strong>Quem faz:</strong> RH e comunicação, juntos. Quando fica só com um dos dois, vira benefício sem narrativa ou campanha sem adesão.</li>
+  <li><strong>Quanto custa:</strong> não existe tabela pública confiável. O custo é a soma de plataforma, produção de conteúdo e gestão. Veja a tabela por componente abaixo.</li>
+  <li><strong>Como medir:</strong> eNPS, adesão às campanhas, alcance nos canais e retenção nos primeiros 90 dias.</li>
+</ul>
+
+<h2>Endomarketing e comunicação interna são a mesma coisa?</h2>
+<p>São parentes, não gêmeos. <strong>Comunicação interna</strong> é o sistema permanente: canais, fluxo de informação, rituais, quem fala o quê e quando. <strong>Endomarketing</strong> é a camada de campanha: usar linguagem de marca, narrativa e experiência para engajar o colaborador numa causa, numa mudança ou na cultura.</p>
+<p>Uma forma simples de separar: a comunicação interna garante que todo mundo saiba. O endomarketing garante que todo mundo se importe. Sem a primeira, a campanha não chega. Sem a segunda, a informação chega e ninguém age.</p>
+
+<h2>Por que o tema subiu na pauta das diretorias</h2>
+<p>Na pesquisa Tendências da Comunicação Organizacional 2026, da Aberje, feita com 145 organizações, a comunicação interna aparece em primeiro lugar entre os processos que vão ganhar relevância e investimento no ano, com 32% das respostas. Em outra pesquisa da Aberje com a Cortex, 80% das empresas reconhecem a comunicação interna como estratégica para fortalecer a cultura.</p>
+<p>Os desafios também estão mapeados. Na 8ª edição da pesquisa de Tendências em Comunicação Interna, da Ação Integrada com a Aberje, o principal deles é engajar lideranças como comunicadores (64%), seguido de mensurar resultados (52%), comunicar estratégia e cultura (49%) e alcançar os públicos operacionais (46%). As ações abaixo respondem a esses quatro pontos.</p>
+
+<h2>8 ações de endomarketing que funcionam</h2>
+<h3>1. Kit de comunicação para líderes</h3>
+<p>Se o gestor é o canal mais difícil de ativar, entregue o trabalho pronto: roteiro de três minutos para a reunião de equipe, um slide, perguntas frequentes e o que fazer se alguém discordar. Líder que não sabe o que dizer não diz nada.</p>
+<h3>2. Vídeo de cultura com gente de verdade</h3>
+<p>Manifesto de cultura gravado com colaboradores reais, e não com banco de imagem. É a peça que mais gera orgulho e a que mais circula para fora, no LinkedIn de quem aparece nela. Funciona também como peça de marca empregadora para atrair candidatos.</p>
+<h3>3. Onboarding que parece marca, não protocolo</h3>
+<p>Kit de boas-vindas, vídeo do primeiro dia e um guia da cultura com a mesma identidade da marca externa. Os primeiros 90 dias definem se a pessoa fica.</p>
+<h3>4. Canais pensados para o operacional</h3>
+<p>Quem não fica na frente de um computador não lê e-mail corporativo. TV corporativa no refeitório, mural, WhatsApp com regras claras e conteúdo em vídeo curto chegam onde a intranet não chega.</p>
+<h3>5. Campanhas com identidade própria</h3>
+<p>Segurança, metas, lançamento interno de produto, mudança de processo. Uma campanha com nome, identidade visual e calendário é lembrada. Um comunicado em PDF é arquivado.</p>
+<h3>6. Reconhecimento visível</h3>
+<p>Reconhecer em público, com critério claro e com frequência. Reconhecimento raro vira loteria. Reconhecimento sem critério vira política.</p>
+<h3>7. Escuta antes de campanha</h3>
+<p>Pesquisa de clima, eNPS e conversas com grupos pequenos antes de decidir o que comunicar. Campanha que responde a uma dor real tem adesão. Campanha que responde ao que a diretoria acha tem curtidas.</p>
+<h3>8. Marca interna com manual próprio</h3>
+<p>Modelos de apresentação, crachá, e-mail e posts internos com a identidade da empresa. Sem isso, cada área cria a própria versão da marca. Veja o guia sobre <a href="/conteudo/manual-de-marca">o que um manual de marca precisa ter</a>.</p>
+
+<h2>Quanto custa endomarketing em 2026</h2>
+<p>Diferente de logo ou site, endomarketing não tem uma faixa de mercado única, porque não é um produto. É a soma de três frentes. Abaixo, referências públicas para cada componente.</p>
+<table>
+  <thead><tr><th>Componente</th><th>Referência de mercado</th></tr></thead>
+  <tbody>
+    <tr><td>TV corporativa (software, por número de telas)</td><td>R$ 79 a R$ 420 por mês</td></tr>
+    <tr><td>Plataforma de engajamento e comunicação interna</td><td>acima de R$ 3.000 por mês, até mais de R$ 15.000 em grandes contas</td></tr>
+    <tr><td>Design recorrente com freelancer</td><td>R$ 1.500 a R$ 5.000 por mês</td></tr>
+    <tr><td>Roteiro de vídeo institucional (2 a 3 min)</td><td>R$ 1.200 a R$ 3.000</td></tr>
+    <tr><td>Vídeo institucional simples, uma locação</td><td>R$ 3.000 a R$ 7.000</td></tr>
+    <tr><td>Vídeo com várias locações</td><td>R$ 8.000 a R$ 18.000</td></tr>
+  </tbody>
+</table>
+<p>Na prática, as empresas se organizam de três jeitos:</p>
+<ul>
+  <li><strong>Interno com ferramentas:</strong> o time de RH ou comunicação produz, com uma plataforma e design pontual. Mais barato, mas depende de alguém com tempo e repertório de comunicação.</li>
+  <li><strong>Projetos pontuais com agência:</strong> uma campanha, um vídeo de cultura, um onboarding. Bom para começar e provar valor.</li>
+  <li><strong>Programa contínuo com agência:</strong> diagnóstico, calendário anual, produção e mensuração. Endomarketing é construído em ciclos, por isso o modelo de parceria mensal tende a gerar mais resultado que campanhas soltas.</li>
+</ul>
+
+<h2>O que faz o custo subir</h2>
+<ul>
+  <li><strong>Número de colaboradores e unidades.</strong> Mais locais significam mais canais, mais impressos e mais diárias de gravação.</li>
+  <li><strong>Público operacional.</strong> Alcançar quem está na fábrica, na loja ou na rua exige formatos físicos e vídeo.</li>
+  <li><strong>Produção audiovisual.</strong> Vídeo com colaboradores reais exige roteiro, direção e captação. É o item mais caro e o que mais engaja.</li>
+  <li><strong>Plataforma.</strong> Licenças de software costumam ser cobradas por usuário ou por tela.</li>
+  <li><strong>Mensuração.</strong> Pesquisas, painéis e relatórios mensais têm custo, e sem eles o programa vira opinião.</li>
+</ul>
+
+<h2>O que exigir antes de contratar</h2>
+<ul>
+  <li>Diagnóstico antes da campanha: como o fornecedor vai entender o clima e a cultura atuais.</li>
+  <li>Calendário com objetivos por ação, e não só uma lista de peças.</li>
+  <li>Plano para alcançar o público operacional.</li>
+  <li>Como os líderes serão ativados.</li>
+  <li>Indicadores combinados antes de começar: eNPS, adesão, alcance, retenção.</li>
+  <li>Direito de uso de imagem dos colaboradores que aparecem nas peças, com autorização por escrito.</li>
+</ul>
+
+<h2>Sinais de que o seu endomarketing virou decoração</h2>
+<ul>
+  <li>Campanhas só em datas comemorativas.</li>
+  <li>Comunicados que chegam primeiro pela rádio-corredor.</li>
+  <li>Líderes que ficam sabendo das mudanças junto com o time.</li>
+  <li>Nenhum número para mostrar ao fim do ano além de "foi bem recebido".</li>
+</ul>
+
+<h2>Como a Melo faz</h2>
+<p>Trabalhamos endomarketing a partir da marca: a cultura que a empresa comunica para dentro precisa ser a mesma que o cliente vê. Temos estúdio de gravação próprio em São Paulo e equipe interna de roteiro, captação, motion e design, o que permite produzir vídeos de cultura, onboarding e campanhas internas sob a mesma direção. Um exemplo é o manifesto de cultura <a href="/syn">Sou SYN</a>, criado para a SYN, empresa do grupo Cyrela. Cada projeto começa por uma conversa de 30 minutos, sem custo, para entender o que a cultura precisa resolver. Veja também o serviço de <a href="/video-institucional">vídeo institucional</a>.</p>
+`,
+    faq: [
+      ["O que é endomarketing?", "É o conjunto de ações que comunica a marca, a cultura e a estratégia da empresa para os próprios colaboradores, com a mesma intenção e cuidado do marketing feito para o cliente."],
+      ["Qual a diferença entre endomarketing e comunicação interna?", "Comunicação interna é o sistema permanente de canais e fluxos de informação. Endomarketing é a camada de campanhas e experiências que usa linguagem de marca para engajar o colaborador. A comunicação interna faz a informação chegar. O endomarketing faz as pessoas se importarem com ela."],
+      ["Quanto custa endomarketing?", "Não existe tabela pública única. O custo soma plataforma (de R$ 79 por mês em TV corporativa a mais de R$ 3.000 por mês em plataformas de engajamento), produção de conteúdo (vídeos de R$ 3.000 a R$ 18.000) e gestão, interna ou com agência."],
+      ["Quais são exemplos de ações de endomarketing?", "Kit de comunicação para líderes, vídeo de cultura com colaboradores reais, onboarding com identidade de marca, canais para o público operacional, campanhas com identidade própria, programas de reconhecimento e pesquisas de escuta como o eNPS."],
+      ["Como medir o resultado do endomarketing?", "Com indicadores combinados antes de começar: eNPS, adesão às campanhas, alcance nos canais internos, participação em pesquisas e retenção de novos colaboradores nos primeiros 90 dias."],
+    ],
+    fontes: [
+      ["Gallup: State of the Global Workplace 2026", "https://www.gallup.com/workplace/349484/state-workplace.aspx"],
+      ["Gallup via PR Newswire: engajamento global cai para 20%", "https://www.prnewswire.com/br/comunicados-para-a-imprensa/o-nivel-de-engajamento-global-dos-funcionarios-e-o-mais-baixo-desde-2020-302733777.html"],
+      ["Times Brasil: 32% dos trabalhadores brasileiros estão engajados", "https://timesbrasil.com.br/colunas/joaquim-santini/o-trabalhador-brasileiro-e-otimista-engajado-esta-exausto/"],
+      ["Jornal da USP: pesquisa Tendências da Comunicação Organizacional 2026, da Aberje", "https://jornal.usp.br/?p=1048910"],
+      ["Diário do Comércio: 8ª pesquisa de Tendências em Comunicação Interna (Ação Integrada e Aberje)", "https://diariodocomercio.com.br/negocios/comunicacao-interna-eficiente-exige-lideranca-disposta-a-mudar/"],
+      ["Grandes Nomes da Propaganda: pesquisa Aberje e Cortex sobre comunicação interna", "https://grandesnomesdapropaganda.com.br/mercado/planejamento-2026-para-engajare-colaboradores/"],
+      ["Guia das Ferramentas: preços de ferramentas de endomarketing", "https://guiadasferramentas.com.br/blog/melhores-ferramentas-de-endomarketing-guia-completo-2025"],
+      ["Cronoshare: quanto custa design gráfico", "https://www.cronoshare.com.br/quanto-custa/design-grafico"],
+      ["FreelaSemCrise: quanto cobrar por roteiro de vídeo em 2026", "https://www.freelasemcrise.com.br/quanto-cobrar/roteiro-video"],
+      ["FreelaSemCrise: quanto cobrar por produção de vídeo institucional em 2026", "https://www.freelasemcrise.com.br/quanto-cobrar/producao-video-institucional"],
+      ["Google Trends: interesse por endomarketing e comunicação interna no Brasil, dez/2025 a dez/2026", "https://trends.google.com/trends/explore?geo=BR&q=endomarketing,comunica%C3%A7%C3%A3o%20interna&hl=pt-BR"],
+    ],
+  },
+  {
     slug: "manual-de-marca",
     servico: "identidade-visual",
     data: "2026-12-17",
