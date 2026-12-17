@@ -37,7 +37,7 @@ eleventyComputed:
   <h1>{{ art.titulo }}</h1>
   <p class="lead">{{ art.resumo }}</p>
 </section>
-<p class="legal-updated">Atualizado em {{ art.data | replace("2026-12-10", "10 de dezembro de 2026") }} · Por Melo Creative</p>
+<p class="legal-updated">Atualizado em {{ art.data | dataBR }} · Por Melo Creative</p>
 
 <article class="legal-content art-body">
 {{ art.corpo | safe }}
