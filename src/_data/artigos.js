@@ -3,6 +3,107 @@
 // cada projeto passa por diagnóstico antes da proposta.
 module.exports = [
   {
+    slug: "quanto-custa-landing-page",
+    servico: "site-institucional",
+    data: "2026-12-17",
+    titulo: "Quanto custa uma landing page em 2026? E quanto custa uma que não converte",
+    metaTitle: "Quanto custa uma landing page em 2026? | Melo",
+    metaDescription:
+      "Faixas de preço de landing page no Brasil em 2026, do construtor à agência, taxa de conversão de referência e o que exigir para a página gerar lead, não só existir.",
+    resumo:
+      "Uma landing page custa de cerca de R$ 300 a mais de R$ 15.000 no Brasil. O preço da página importa menos que a taxa de conversão: a mediana de mercado é 6,6%, e cada ponto abaixo disso encarece cada lead.",
+    corpo: `
+<p>Landing page é a peça de marketing com a conta mais fácil de fazer e a que menos gente faz. A empresa compara orçamentos de R$ 800 e de R$ 8.000, escolhe o mais barato e depois investe dez vezes isso em anúncio para mandar tráfego a uma página que não converte. O custo real de uma landing page não está na proposta. Está no custo por lead.</p>
+<p>Este guia mostra quanto custa uma landing page no Brasil em 2026, qual taxa de conversão usar como referência e o que separa uma página que existe de uma página que vende.</p>
+
+<h2>Resposta rápida: faixas de mercado em 2026</h2>
+<table>
+  <thead><tr><th>Tipo de projeto</th><th>Faixa de mercado</th></tr></thead>
+  <tbody>
+    <tr><td>Página simples em construtor (Elementor, Wix), com freelancer</td><td>R$ 500 a R$ 1.200</td></tr>
+    <tr><td>Página personalizada em HTML e CSS, com freelancer</td><td>R$ 1.200 a R$ 3.000</td></tr>
+    <tr><td>Teto praticado por autônomos, por página</td><td>cerca de R$ 5.000</td></tr>
+    <tr><td>Amplitude total do mercado, do iniciante à agência de conversão</td><td>R$ 300 a mais de R$ 15.000</td></tr>
+    <tr><td>Ferramentas de landing page (ex.: Unbounce)</td><td>US$ 64 a US$ 249 por mês</td></tr>
+  </tbody>
+</table>
+<p>As faixas de autônomos raramente incluem texto, estratégia de oferta e integração com CRM. Em projetos de agência, esses itens costumam fazer parte do escopo, e é por isso que o preço sobe.</p>
+
+<h2>A conta que ninguém faz: custo por lead</h2>
+<p>Segundo o Conversion Benchmark Report da Unbounce, que analisou 41 mil landing pages, 464 milhões de visitas e 57 milhões de conversões, a mediana de conversão de landing pages, considerando todos os setores, é de <strong>6,6%</strong>. A HubSpot aponta uma média parecida, de 5,89%.</p>
+<p>Agora um exemplo hipotético, só para mostrar a lógica. Uma campanha leva 2.000 visitantes para a página no mês:</p>
+<ul>
+  <li>Página que converte 2%: <strong>40 leads</strong>.</li>
+  <li>Página na mediana de mercado, 6,6%: <strong>132 leads</strong>.</li>
+</ul>
+<p>Mesmo investimento em mídia, mais que o triplo de contatos. Se a campanha custou R$ 6.000, o lead sai a R$ 150 na primeira página e a cerca de R$ 45 na segunda. Em poucos meses, a diferença paga qualquer diferença de orçamento entre as duas páginas.</p>
+
+<h2>Velocidade é dinheiro, literalmente</h2>
+<p>Dados do Google com a SOASTA mostram que, quando o carregamento de uma página passa de 1 para 3 segundos, a probabilidade de o visitante ir embora aumenta 32%. No estudo Milliseconds Make Millions, publicado pelo Google, uma melhora de apenas 0,1 segundo na velocidade do site no celular elevou a conversão em 8,4% no varejo e em 10,1% em viagens.</p>
+<p>Por isso, uma landing page pesada, com dez plugins e um vídeo de fundo que ninguém pediu, pode sair barata no orçamento e cara na campanha.</p>
+
+<h2>O que faz o preço subir (ou cair)</h2>
+<ul>
+  <li><strong>Copy e oferta.</strong> Quem escreve o texto e quem define a oferta. Uma página bonita com uma oferta fraca não converte.</li>
+  <li><strong>Design sob medida ou modelo.</strong> Modelo é mais rápido. Sob medida traduz a marca e diferencia da concorrência que usa o mesmo modelo.</li>
+  <li><strong>Código ou construtor.</strong> Página em código costuma ser mais leve e rápida. Construtor é mais fácil de editar.</li>
+  <li><strong>Integrações.</strong> CRM, RD Station, HubSpot, WhatsApp, pixel de anúncios e eventos de conversão.</li>
+  <li><strong>Variações para teste A/B.</strong> Duas versões de título ou de oferta para descobrir o que converte mais.</li>
+  <li><strong>Prazo.</strong> Página para ontem custa mais.</li>
+</ul>
+
+<h2>O que uma landing page que converte precisa ter</h2>
+<ul>
+  <li>Uma única oferta e uma única ação. Menu completo e cinco botões diferentes dividem a atenção.</li>
+  <li>Título que diz o que a pessoa ganha, e não o nome do produto.</li>
+  <li>Prova acima da dobra: números, logos de clientes ou um depoimento real.</li>
+  <li>Formulário com o mínimo de campos necessário para qualificar o lead.</li>
+  <li>Carregamento rápido no celular, medido no PageSpeed Insights.</li>
+  <li>Medição configurada antes de ligar o anúncio: eventos de conversão, UTMs e integração com o CRM.</li>
+</ul>
+
+<h2>Landing page ou site institucional?</h2>
+<p>Não é uma escolha. O site institucional explica a empresa e sustenta a busca orgânica. A landing page recebe o tráfego de uma campanha e tem um único objetivo. Empresas que mandam anúncio para a página inicial do site costumam pagar mais caro por lead, porque a página inicial fala com todo mundo e não pede nada a ninguém. Veja também <a href="/conteudo/quanto-custa-site-institucional">quanto custa um site institucional</a>.</p>
+
+<h2>O que exigir na proposta antes de contratar</h2>
+<ul>
+  <li>Quem escreve a copy e quantas rodadas de ajuste estão incluídas.</li>
+  <li>Meta de velocidade no celular e como ela será medida.</li>
+  <li>Integrações incluídas: CRM, pixel, WhatsApp, e-mail.</li>
+  <li>Se você consegue editar textos e imagens sem depender do fornecedor.</li>
+  <li>De quem é o domínio, a hospedagem e o código.</li>
+  <li>Se há acompanhamento depois do lançamento para ajustar com base nos dados.</li>
+</ul>
+
+<h2>Sinais de alerta</h2>
+<p>Proposta sem nenhuma menção a conversão, página entregue sem eventos de medição configurados, e fornecedor que não pergunta de onde vem o tráfego. Landing page não é peça de design. É peça de venda.</p>
+
+<h2>Quanto tempo leva</h2>
+<p>Na Melo, uma landing page fica pronta em cerca de 2 semanas, da estratégia da oferta à publicação com medição configurada.</p>
+
+<h2>Como a Melo faz</h2>
+<p>Construímos landing pages em código, leves e rápidas no celular, com copy escrita a partir da oferta e do público, e com medição de conversão configurada antes de qualquer anúncio. Cada projeto começa por uma conversa de 30 minutos, sem custo, para entender o que a página precisa gerar. Veja o serviço de <a href="/site-institucional">sites e landing pages</a> e os cases de Skintec, KHS e 4Research.</p>
+`,
+    faq: [
+      ["Quanto custa uma landing page?", "No Brasil, em 2026, uma landing page custa de cerca de R$ 300, com freelancer iniciante, a mais de R$ 15.000, com agência especializada em conversão. Páginas personalizadas feitas por autônomos costumam ficar entre R$ 1.200 e R$ 3.000."],
+      ["Qual é uma boa taxa de conversão para landing page?", "A mediana de mercado, segundo o Conversion Benchmark Report da Unbounce, é de 6,6% considerando todos os setores. O número varia bastante por setor, por isso o melhor parâmetro é o histórico da própria empresa."],
+      ["Qual a diferença entre landing page e site?", "O site institucional apresenta a empresa e sustenta a busca orgânica. A landing page recebe o tráfego de uma campanha específica e tem uma única ação, como preencher um formulário ou chamar no WhatsApp."],
+      ["A velocidade da landing page afeta a conversão?", "Sim. Dados do Google mostram que a probabilidade de abandono cresce 32% quando o carregamento passa de 1 para 3 segundos, e que uma melhora de 0,1 segundo no celular aumentou a conversão em 8,4% no varejo."],
+      ["Quanto tempo leva para criar uma landing page?", "Na Melo, cerca de 2 semanas, incluindo estratégia da oferta, copy, design, desenvolvimento e configuração da medição."],
+    ],
+    fontes: [
+      ["Wix: quanto custa uma landing page", "https://pt.wix.com/blog/quanto-custa-uma-landing-page"],
+      ["FreelaSemCrise: quanto cobrar por criação de landing page em 2026", "https://www.freelasemcrise.com.br/quanto-cobrar/criacao-landing-page"],
+      ["Big Data University: preço de landing page em 2026", "https://bigdatauniversity.com.br/quanto-cobrar-por-uma-landing-page/"],
+      ["Landingi: planos e preços da Unbounce", "https://landingi.com/pt-br/unbounce/precos/"],
+      ["Unbounce: taxa média de conversão de landing pages", "https://unbounce.com/landing-page-benchmarks/"],
+      ["SeedProd: boa taxa de conversão de landing page em 2026", "https://www.seedprod.com/pt/landing-page-conversion-rates/"],
+      ["Shopify Brasil: estatísticas de tempo de carregamento", "https://www.shopify.com/br/blog/estatisticas-de-tempo-de-carregamento-de-site"],
+      ["web.dev (Google): Milliseconds Make Millions", "https://web.dev/case-studies/milliseconds-make-millions?hl=pt-BR"],
+      ["Google Trends: interesse por landing page no Brasil, dez/2025 a dez/2026", "https://trends.google.com/trends/explore?geo=BR&q=landing%20page&hl=pt-BR"],
+    ],
+  },
+  {
     slug: "endomarketing",
     servico: "video-institucional",
     data: "2026-12-17",
