@@ -145,7 +145,7 @@
       </ul></div>
     </div>
     <div class="legal">
-      <span>© 2019–2026 {{ site.legalName }} · CNPJ {{ site.cnpj }}</span>
+      <span>© 2019–2026 {{ site.legalName }} · CNPJ {{ site.cnpj }}{% if lang == "pt" %} · <a href="/cnpj">Histórico do CNPJ</a>{% endif %}</span>
       <nav><a href="/termos-e-condicoes">{{ c.footer.terms }}</a><a href="/politica-de-privacidade">{{ c.footer.privacy }}</a><a href="/politica-de-cookies">{{ c.footer.cookies }}</a></nav>
       {% include "partials/v2-social.njk" %}
     </div>
@@ -157,6 +157,24 @@
   <div class="frame" id="reelFrame"></div>
 </div>
 
+{% if lang == "pt" and slug != "cnpj" %}
+<aside class="cnpj-notice" id="cnpjNotice" hidden>
+  <a href="/cnpj">Atualizamos nosso CNPJ. <b>Saiba mais</b></a>
+  <button type="button" aria-label="Fechar aviso">✕</button>
+</aside>
+<script>
+(function(){
+  var el=document.getElementById('cnpjNotice'); if(!el) return;
+  if(new Date()>new Date('2027-03-20T23:59:59-03:00')) return;
+  var k='melo-cnpj-notice';
+  try{ if(localStorage.getItem(k)) return; }catch(e){}
+  el.hidden=false;
+  el.querySelector('button').addEventListener('click',function(){
+    el.hidden=true; try{ localStorage.setItem(k,'1'); }catch(e){}
+  });
+})();
+</script>
+{% endif %}
 <script>window.MELO={reel:"{{ v2.reel }}",lang:"{{ lang }}",formspree:"{{ site.formspreeId }}",msg:{{ c.contactSec | dump | safe }}};</script>
 <script src="/assets/js/v2.js?v={{ build.date }}" defer></script>
 </body>
