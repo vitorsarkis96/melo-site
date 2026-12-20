@@ -169,6 +169,12 @@
   var k='melo-cnpj-notice';
   try{ if(localStorage.getItem(k)) return; }catch(e){}
   el.hidden=false;
+  var hero=document.querySelector('section.hero');
+  if(hero && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(en){
+      el.classList.toggle('on',!en[0].isIntersecting);
+    }).observe(hero);
+  } else { el.classList.add('on'); }
   el.querySelector('button').addEventListener('click',function(){
     el.hidden=true; try{ localStorage.setItem(k,'1'); }catch(e){}
   });

@@ -737,3 +737,5 @@ p:empty,.lead:empty,h3:empty{display:none}
 .cnpj-notice button:hover{color:var(--ink)}
 .legal span a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
 .legal-content li{margin-bottom:var(--s-3)}
+.cnpj-notice{opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s,transform .35s var(--out),visibility .35s}
+.cnpj-notice.on{opacity:1;visibility:visible;transform:none}
