@@ -4,6 +4,7 @@
 module.exports = [
   {
     slug: "quanto-custa-landing-page",
+    cta: {"id": "escopo", "title": "Proposta com escopo fechado, sem surpresa no meio do projeto", "lead": "Toda proposta da Melo começa por um diagnóstico e lista entregas, prazos e rodadas de revisão antes de qualquer valor. Você sabe exatamente o que está comprando.", "project": "O que você quer orçar?", "projectPh": "Ex.: landing page para uma campanha de captação no LinkedIn.", "send": "Pedir proposta", "ok": "Recebido! Vamos te chamar para entender o projeto."},
     servico: "site-institucional",
     data: "2026-12-17",
     titulo: "Quanto custa uma landing page em 2026? E quanto custa uma que não converte",
@@ -366,6 +367,7 @@ module.exports = [
   },
   {
     slug: "quanto-custa-identidade-visual",
+    cta: {"id": "estimativa", "title": "Receba uma estimativa para o seu projeto hoje mesmo", "lead": "Conte o desafio em poucas linhas. O fundador responde no mesmo dia com uma faixa de investimento para o seu caso, sem compromisso.", "project": "O que a sua empresa precisa?", "projectPh": "Ex.: identidade visual completa para uma clínica com 3 unidades.", "send": "Quero minha estimativa", "note": "Enviou fora do horário comercial? Respondemos no próximo dia útil.", "ok": "Recebido! Sua estimativa chega pelo contato que você deixou."},
     servico: "identidade-visual",
     data: "2026-12-10",
     titulo: "Quanto custa uma identidade visual em 2026?",
@@ -432,6 +434,7 @@ module.exports = [
   },
   {
     slug: "quanto-custa-video-institucional",
+    cta: {"id": "estimativa", "title": "Receba uma estimativa para o seu projeto hoje mesmo", "lead": "Conte o desafio em poucas linhas. O fundador responde no mesmo dia com uma faixa de investimento para o seu caso, sem compromisso.", "project": "O que a sua empresa precisa?", "projectPh": "Ex.: vídeo institucional de 2 minutos para apresentar a empresa a investidores.", "send": "Quero minha estimativa", "note": "Enviou fora do horário comercial? Respondemos no próximo dia útil.", "ok": "Recebido! Sua estimativa chega pelo contato que você deixou."},
     servico: "video-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um vídeo institucional em 2026?",
@@ -497,6 +500,7 @@ module.exports = [
   },
   {
     slug: "quanto-custa-site-institucional",
+    cta: {"id": "plano", "title": "Antes do preço, o escopo certo", "lead": "Em 30 minutos com o fundador, a gente define o que a sua empresa precisa e você sai com um plano de investimento para o projeto. Sem custo e sem compromisso.", "project": "Qual é o desafio da sua empresa?", "projectPh": "Ex.: o site não mostra o tamanho que a empresa tem hoje.", "send": "Quero meu plano de investimento", "ok": "Recebido! Vamos te chamar para marcar a conversa."},
     servico: "site-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um site institucional em 2026?",

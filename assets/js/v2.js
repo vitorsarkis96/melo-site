@@ -106,8 +106,8 @@
         const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
         if(!r.ok)throw 0;
         form.reset();note.textContent=msg.ok||'';
-        window.va&&va('event',{name:'Formulario Enviado',data:{pagina:location.pathname}});
-      }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)';window.va&&va('event',{name:'Formulario Erro',data:{pagina:location.pathname}})}
+        window.va&&va('event',{name:'Formulario Enviado',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}});
+      }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)';window.va&&va('event',{name:'Formulario Erro',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}})}
       if(btn)btn.disabled=false;
     });
     $$('#briefForm input,#briefForm textarea').forEach(i=>i.addEventListener('input',()=>i.removeAttribute('aria-invalid')));

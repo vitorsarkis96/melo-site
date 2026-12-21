@@ -181,7 +181,7 @@
 })();
 </script>
 {% endif %}
-<script>window.MELO={reel:"{{ v2.reel }}",lang:"{{ lang }}",formspree:"{{ site.formspreeId }}",msg:{{ c.contactSec | dump | safe }}};</script>
+<script>window.MELO={reel:"{{ v2.reel }}",lang:"{{ lang }}",formspree:"{{ site.formspreeId }}",msg:{{ c.contactSec | merge(art.cta if (art and art.cta) else null) | dump | safe }}};</script>
 <script src="/assets/js/v2.js?v={{ build.date }}" defer></script>
 </body>
 </html>

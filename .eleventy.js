@@ -37,6 +37,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("caseIndex", (cases, slug) => (cases || []).findIndex((c) => c.slug === slug) + 1);
   // Página de serviço (src/_data/servicos.js) ligada a uma aba de serviço da home.
   eleventyConfig.addFilter("svcFor", (list, key) => (list || []).find((s) => s.homeKey === key));
+  eleventyConfig.addFilter("merge", (a, b) => Object.assign({}, a || {}, b || {}));
   eleventyConfig.addFilter("dataBR", (iso) => {
     const m = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
     const [y, mo, d] = String(iso).split("-").map(Number);
