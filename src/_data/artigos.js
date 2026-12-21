@@ -7,9 +7,9 @@ module.exports = [
     servico: "site-institucional",
     data: "2026-12-17",
     titulo: "Quanto custa uma landing page em 2026? E quanto custa uma que não converte",
-    metaTitle: "Quanto custa uma landing page em 2026? | Melo",
+    metaTitle: "Quanto custa uma landing page em 2026? R$ 300 a R$ 15 mil",
     metaDescription:
-      "Faixas de preço de landing page no Brasil em 2026, do construtor à agência, taxa de conversão de referência e o que exigir para a página gerar lead, não só existir.",
+      "Preço de landing page no Brasil, do construtor à agência, e a conta que importa: entre 2% e 6,6% de conversão, o custo por lead muda mais de 3 vezes.",
     resumo:
       "Uma landing page custa de cerca de R$ 300 a mais de R$ 15.000 no Brasil. O preço da página importa menos que a taxa de conversão: a mediana de mercado é 6,6%, e cada ponto abaixo disso encarece cada lead.",
     corpo: `
@@ -369,9 +369,9 @@ module.exports = [
     servico: "identidade-visual",
     data: "2026-12-10",
     titulo: "Quanto custa uma identidade visual em 2026?",
-    metaTitle: "Quanto custa uma identidade visual em 2026? | Melo",
+    metaTitle: "Quanto custa uma identidade visual em 2026? R$ 1,5 a 15 mil",
     metaDescription:
-      "Faixas de preço de identidade visual no Brasil em 2026, do freelancer à agência, o que faz o valor subir e o que exigir na proposta antes de contratar.",
+      "Faixas de preço de identidade visual no Brasil: logo, identidade básica, manual de marca e rebranding. Veja o que muda o valor e o que exigir na proposta.",
     resumo:
       "No Brasil, uma identidade visual vai de cerca de R$ 1.500 com freelancer a mais de R$ 15.000 em projetos de agência com estratégia. O escopo decide o preço, não o logo.",
     corpo: `
@@ -435,9 +435,9 @@ module.exports = [
     servico: "video-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um vídeo institucional em 2026?",
-    metaTitle: "Quanto custa um vídeo institucional em 2026? | Melo",
+    metaTitle: "Quanto custa um vídeo institucional em 2026? R$ 3 a 30 mil",
     metaDescription:
-      "Faixas de preço de vídeo institucional no Brasil em 2026, o que encarece a produção (roteiro, locações, motion) e o que exigir da produtora antes de fechar.",
+      "Faixas de preço de vídeo institucional no Brasil por duração e número de locações, o que encarece a produção e o que exigir no orçamento antes de fechar.",
     resumo:
       "Um vídeo institucional no Brasil costuma custar de R$ 3.000 a R$ 30.000. Duração, número de locações, roteiro e motion design explicam quase toda a diferença.",
     corpo: `
@@ -500,9 +500,9 @@ module.exports = [
     servico: "site-institucional",
     data: "2026-12-10",
     titulo: "Quanto custa um site institucional em 2026?",
-    metaTitle: "Quanto custa um site institucional em 2026? | Melo",
+    metaTitle: "Quanto custa um site institucional em 2026? R$ 3 a 18 mil",
     metaDescription:
-      "Faixas de preço de site institucional no Brasil em 2026, do freelancer à agência, custos recorrentes e o que exigir na proposta para o site gerar conversa.",
+      "Preço de site institucional no Brasil com freelancer, agência e projeto sob medida, mais os custos anuais de hospedagem e manutenção. Veja o que exigir.",
     resumo:
       "Um site institucional no Brasil vai de cerca de R$ 3.000 a R$ 18.000 na maioria dos projetos, e pode passar de R$ 50.000 quando é personalizado e integrado.",
     corpo: `
