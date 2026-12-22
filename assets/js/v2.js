@@ -90,9 +90,25 @@
   if(pRows.length){const lit=()=>{const lim=innerHeight*.62;pRows.forEach(r=>r.classList.toggle('lit',r.getBoundingClientRect().top<lim))};addEventListener('scroll',()=>requestAnimationFrame(lit),{passive:true});lit()}
 
   /* FORMULÁRIO */
+  /* UTM da primeira página da visita: guardada para ir junto no contato */
+  const UTM=['utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+  try{const q=new URLSearchParams(location.search);if(UTM.some(k=>q.get(k))){const u={};UTM.forEach(k=>{const v=q.get(k);if(v)u[k]=v.slice(0,120)});sessionStorage.setItem('melo_utm',JSON.stringify(u))}}catch(_){}
   const form=$('#briefForm');
   if(form){
     const note=$('#fNote'),msg=M.msg||{};
+    const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const done=(nome,followUp)=>{
+      const first=(nome.split(/\s+/)[0]||'').slice(0,40);
+      const title=msg.okTitle?msg.okTitle.replace('{nome}',first):(msg.ok||'');
+      const box=document.createElement('div');box.className='f-done';box.setAttribute('role','status');box.tabIndex=-1;
+      box.innerHTML='<span class="f-done-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>'
+        +'<h3>'+esc(title)+'</h3>'
+        +(followUp&&/^https:\/\//.test(followUp)?'<p class="lead">'+esc(msg.followLead||'')+'</p><div class="f-done-ctas"><a class="btn btn-gray" href="'+esc(followUp)+'" target="_blank" rel="noopener">'+esc(msg.followCta||'Briefing')+' <svg class="ar" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 6h10M7 2l4 4-4 4"/></svg></a><button type="button" class="f-done-later">'+esc(msg.later||'')+'</button></div>':'');
+      form.style.display='none';form.after(box);box.focus({preventScroll:true});
+      const back=()=>{box.remove();form.style.display='';note.textContent=msg.ok||''};
+      const later=box.querySelector('.f-done-later');if(later)later.addEventListener('click',back);
+      const go=box.querySelector('a.btn');if(go)go.addEventListener('click',()=>{window.va&&va('event',{name:'Briefing Aberto',data:{pagina:location.pathname}})});
+    };
     form.addEventListener('submit',async e=>{
       e.preventDefault();
       const nome=form.nome.value.trim(),cont=form.contato.value.trim();
@@ -102,11 +118,16 @@
       const btn=form.querySelector('button[type=submit]');
       if(form._gotcha&&form._gotcha.value)return;
       note.style.color='';note.textContent=msg.sending||'';if(btn)btn.disabled=true;
+      const fd=new FormData(form);
+      fd.set('pagina',location.pathname);
+      try{const u=JSON.parse(sessionStorage.getItem('melo_utm')||'{}');Object.keys(u).forEach(k=>UTM.includes(k)&&fd.set(k,u[k]))}catch(_){}
       try{
-        const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+        const r=await fetch(form.action,{method:'POST',body:fd,headers:{Accept:'application/json'}});
         if(!r.ok)throw 0;
-        form.reset();note.textContent=msg.ok||'';
+        const data=await r.json().catch(()=>({}));
+        form.reset();note.textContent='';
         window.va&&va('event',{name:'Formulario Enviado',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}});
+        done(nome,data&&data.followUp);
       }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)';window.va&&va('event',{name:'Formulario Erro',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}})}
       if(btn)btn.disabled=false;
     });

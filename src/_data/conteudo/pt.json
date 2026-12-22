@@ -208,6 +208,10 @@
     "err": "Não foi possível enviar agora. Tente pelo WhatsApp.",
     "errName": "Informe seu nome.",
     "errContact": "Informe um e-mail ou telefone válido.",
+    "okTitle": "Recebido, {nome}. Vamos te chamar para marcar o diagnóstico.",
+    "followLead": "Quer adiantar a conversa? Responda o briefing em 2 minutos. Não precisa saber o que pedir: as perguntas guiam você.",
+    "followCta": "Responder o briefing",
+    "later": "Agora não",
     "info": [
       {
         "label": "E-mail",
