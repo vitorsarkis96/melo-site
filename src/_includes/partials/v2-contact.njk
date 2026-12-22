@@ -12,7 +12,8 @@
       </div>
     </div>
     <div class="sheet rv d1">
-      <form id="briefForm"{% if ov %} data-cta="{{ ov.id }}"{% endif %} action="https://formspree.io/f/{{ site.formspreeId }}" method="POST" novalidate>
+      <form id="briefForm"{% if ov %} data-cta="{{ ov.id }}"{% endif %} action="{{ site.deckInbox if site.deckInbox else 'https://formspree.io/f/' + site.formspreeId }}" method="POST" novalidate>
+        <input type="hidden" name="pagina" value="">
         <input type="hidden" name="_subject" value="Novo contato pelo site{% if ov %} ({{ ov.id }}){% endif %}">{% if ov %}<input type="hidden" name="cta" value="{{ ov.id }}">{% endif %}
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
         <div class="f-row">

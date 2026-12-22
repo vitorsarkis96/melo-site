@@ -176,6 +176,10 @@
     "err": "Couldn't send right now. Try WhatsApp.",
     "errName": "Please enter your name.",
     "errContact": "Please enter a valid email or phone.",
+    "okTitle": "Got it, {nome}. We'll reach out soon.",
+    "followLead": "Want to get ahead? Answer a 2-minute brief. No need to know what to ask for: the questions guide you.",
+    "followCta": "Answer the brief",
+    "later": "Not now",
     "info": [
       {
         "label": "Email",
