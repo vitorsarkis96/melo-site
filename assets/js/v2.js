@@ -116,7 +116,6 @@
       form.nome.setAttribute('aria-invalid',!nome);form.contato.setAttribute('aria-invalid',!!nome&&!ok);
       if(!nome||!ok){window.va&&va('event',{name:'Formulario Invalido',data:{pagina:location.pathname,campo:!nome?'nome':'contato'}});note.textContent=!nome?msg.errName:msg.errContact;note.style.color='var(--orange)';(nome?form.contato:form.nome).focus();return}
       const btn=form.querySelector('button[type=submit]');
-      if(form._gotcha&&form._gotcha.value)return;
       note.style.color='';note.textContent=msg.sending||'';if(btn)btn.disabled=true;
       const fd=new FormData(form);
       fd.set('pagina',location.pathname);

@@ -15,7 +15,7 @@
       <form id="briefForm"{% if ov %} data-cta="{{ ov.id }}"{% endif %} action="{{ site.deckInbox if site.deckInbox else 'https://formspree.io/f/' + site.formspreeId }}" method="POST" novalidate>
         <input type="hidden" name="pagina" value="">
         <input type="hidden" name="_subject" value="Novo contato pelo site{% if ov %} ({{ ov.id }}){% endif %}">{% if ov %}<input type="hidden" name="cta" value="{{ ov.id }}">{% endif %}
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <div style="display:none" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
         <div class="f-row">
           <div class="fld"><label for="fNome"><span data-e="{{ lang }}|contactSec.name">{{ cs.name }}</span></label><input id="fNome" name="nome" autocomplete="name" placeholder="{{ cs.namePh }}" required></div>
           <div class="fld"><label for="fCont"><span data-e="{{ lang }}|contactSec.contact">{{ cs.contact }}</span></label><input id="fCont" name="contato" autocomplete="email" inputmode="email" placeholder="{{ cs.contactPh }}" required></div>
