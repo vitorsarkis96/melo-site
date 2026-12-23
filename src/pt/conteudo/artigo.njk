@@ -33,7 +33,7 @@ eleventyComputed:
 } | dump | safe }}</script>
 
 <section class="case-hero-header art-head">
-  <span class="mono art-crumb"><a href="/conteudo">Conteúdo</a> / Preços</span>
+  <span class="mono art-crumb"><a href="/conteudo">Conteúdo</a> / {{ art.categoria or "Preços" }}</span>
   <h1>{{ art.titulo }}</h1>
   <p class="lead">{{ art.resumo }}</p>
 </section>
@@ -43,8 +43,8 @@ eleventyComputed:
 {{ art.corpo | safe }}
 <h2>Perguntas frequentes</h2>
 {% for f in art.faq %}<h3>{{ f[0] }}</h3><p>{{ f[1] }}</p>{% endfor %}
-<h2>Fontes</h2>
-<ul class="art-fontes">{% for f in art.fontes %}<li><a href="{{ f[1] }}" target="_blank" rel="noopener nofollow">{{ f[0] }}</a></li>{% endfor %}</ul>
+{% if art.fontes.length %}<h2>Fontes</h2>
+<ul class="art-fontes">{% for f in art.fontes %}<li><a href="{{ f[1] }}" target="_blank" rel="noopener nofollow">{{ f[0] }}</a></li>{% endfor %}</ul>{% endif %}
 </article>
 
 {% include "partials/v2-contact.njk" %}
