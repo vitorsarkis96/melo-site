@@ -1,0 +1,26 @@
+<script>
+  /* Visita interna: /?interno=1 marca este navegador e /?interno=0 desmarca. Navegadores de teste também ficam fora.
+     Nesses casos o Vercel Analytics não carrega e nenhum evento é enviado. */
+  (function () {
+    var on = navigator.webdriver === true || /Claude-Agent|HeadlessChrome/i.test(navigator.userAgent);
+    try {
+      var p = new URLSearchParams(location.search).get('interno');
+      if (p === '1') localStorage.setItem('melo_interno', '1');
+      if (p === '0') localStorage.removeItem('melo_interno');
+      if (localStorage.getItem('melo_interno') === '1') on = true;
+      if (p === '1' || p === '0') addEventListener('DOMContentLoaded', function () {
+        var d = document.createElement('div');
+        d.setAttribute('role', 'status');
+        d.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:9999;background:#1c1c1c;color:#fff;font:500 15px/1.4 sans-serif;padding:14px 18px';
+        d.textContent = p === '1' ? 'Este navegador não conta mais nas métricas do site.' : 'Este navegador voltou a contar nas métricas do site.';
+        document.body.appendChild(d);
+        setTimeout(function () { d.remove(); }, 8000);
+      });
+    } catch (_) {}
+    if (on) { window.va = function () {}; return; }
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var s = document.createElement('script');
+    s.defer = true; s.src = '/_vercel/insights/script.js';
+    document.head.appendChild(s);
+  })();
+</script>

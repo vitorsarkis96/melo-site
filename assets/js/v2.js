@@ -125,7 +125,7 @@
         if(!r.ok)throw 0;
         const data=await r.json().catch(()=>({}));
         form.reset();note.textContent='';
-        window.va&&va('event',{name:'Formulario Enviado',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}});
+        window.va&&va('event',{name:data&&data.suspeito?'Formulario Suspeito':'Formulario Enviado',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}});
         done(nome,data&&data.followUp);
       }catch(_){note.textContent=msg.err||'';note.style.color='var(--orange)';window.va&&va('event',{name:'Formulario Erro',data:{pagina:location.pathname,cta:(form.dataset.cta||'padrao')}})}
       if(btn)btn.disabled=false;
