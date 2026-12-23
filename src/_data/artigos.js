@@ -3,6 +3,103 @@
 // cada projeto passa por diagnóstico antes da proposta.
 module.exports = [
   {
+    slug: "como-escolher-agencia-b2b",
+    categoria: "Contratação",
+    cta: {"id": "escolha", "title": "Traga a sua lista de agências. A gente avalia junto", "lead": "Em 30 minutos com o fundador da Melo, você sai com o problema definido, o tipo de fornecedor certo para ele e o que exigir na proposta. Mesmo que a resposta não seja a Melo.", "project": "O que você precisa contratar?", "projectPh": "Ex.: reposicionar a marca e refazer o site antes de uma feira do setor.", "send": "Agendar conversa", "ok": "Recebido! Vamos te chamar para marcar a conversa."},
+    servico: "identidade-visual",
+    data: "2026-12-23",
+    titulo: "Como escolher uma agência para uma empresa B2B técnica",
+    metaTitle: "Como escolher uma agência para empresa B2B técnica | Melo",
+    metaDescription:
+      "Qual tipo de agência contratar para cada problema, 8 critérios de avaliação, perguntas para a reunião e sinais de alerta na proposta. Guia para empresas B2B.",
+    resumo:
+      "Escolha pelo problema, não pelo portfólio. Defina o que precisa mudar, contrate o tipo de agência que resolve isso e compare propostas pelo escopo. Em empresa técnica, o critério decisivo é a capacidade de entender o que você faz.",
+    corpo: `
+<p>Uma empresa de engenharia, saúde ou tecnologia costuma contratar agência do mesmo jeito: pede indicação, recebe três propostas com escopos diferentes e escolhe pelo preço ou pelo portfólio mais bonito. Meses depois, descobre que comprou a coisa errada de um bom fornecedor.</p>
+<p>Este guia é para quem decide essa contratação em uma empresa B2B em que o serviço é difícil de explicar. Ele mostra qual tipo de agência resolve cada problema, como comparar propostas e o que perguntar antes de assinar.</p>
+
+<h2>Resposta rápida</h2>
+<ul>
+  <li><strong>Comece pelo problema:</strong> escreva em uma frase o que precisa mudar no negócio, antes de pedir qualquer orçamento.</li>
+  <li><strong>Escolha o tipo de agência:</strong> assessoria de imprensa, performance, branding, produtora e agência integrada resolvem problemas diferentes.</li>
+  <li><strong>Teste a compreensão:</strong> peça que a agência explique o que a sua empresa faz. Se ela não consegue explicar para você, não vai conseguir explicar para o seu cliente.</li>
+  <li><strong>Compare escopo, não preço:</strong> duas propostas só são comparáveis quando listam as mesmas entregas.</li>
+</ul>
+
+<h2>Qual tipo de agência resolve o seu problema</h2>
+<table>
+  <thead><tr><th>O que está acontecendo</th><th>O que contratar</th></tr></thead>
+  <tbody>
+    <tr><td>A empresa precisa aparecer na imprensa ou proteger a reputação em uma crise</td><td>Assessoria de imprensa e relações públicas</td></tr>
+    <tr><td>A oferta é clara e vende, mas faltam leads</td><td>Agência de performance e mídia</td></tr>
+    <tr><td>O cliente não entende o que a empresa faz, ou ela parece menor do que é</td><td>Agência de branding e posicionamento</td></tr>
+    <tr><td>A marca está resolvida e falta uma peça, como um vídeo ou um site</td><td>Produtora ou estúdio especializado</td></tr>
+    <tr><td>Marca, site, vídeo e materiais dizem coisas diferentes</td><td>Agência que faz tudo sob a mesma direção</td></tr>
+  </tbody>
+</table>
+<p>O erro mais caro é inverter a ordem. Investir em mídia quando o cliente ainda não entende a oferta só leva mais gente para uma página confusa.</p>
+<p>O termo "agência de comunicação corporativa" merece atenção: no Brasil, ele é usado tanto por assessorias de imprensa quanto por agências de marca e conteúdo. Pergunte logo na primeira conversa o que a agência entrega de fato.</p>
+
+<h2>8 critérios para avaliar a agência</h2>
+<h3>1. Entende negócio técnico</h3>
+<p>Procure cases em setores complexos, mesmo que não sejam o seu. Quem já traduziu pesquisa clínica ou engenharia para um público leigo sabe fazer as perguntas certas.</p>
+<h3>2. Diagnostica antes de propor</h3>
+<p>Proposta enviada sem conversa é tabela de preço. Uma boa agência faz perguntas incômodas antes de falar em entrega.</p>
+<h3>3. Mostra o raciocínio, não só o resultado</h3>
+<p>Peça que ela conte um case do começo ao fim: qual era o problema, o que foi decidido e por quê. Portfólio bonito sem história não diz se a agência resolve problema.</p>
+<h3>4. Deixa claro quem vai trabalhar no projeto</h3>
+<p>Pergunte quem atende, quem cria e o que é terceirizado. Terceirizar não é defeito. Esconder é.</p>
+<h3>5. Conhece as regras do seu setor</h3>
+<p>Saúde e advocacia têm limites próprios de publicidade, definidos por CFM e OAB. O fornecedor precisa conhecê-los antes de criar, e não depois da notificação. Veja como isso muda o trabalho em <a href="/empresas-de-saude">saúde</a> e em <a href="/escritorios-de-advocacia">advocacia</a>.</p>
+<h3>6. Trabalha com escopo fechado</h3>
+<p>Entregas, prazos, rodadas de revisão e o que fica de fora, tudo por escrito.</p>
+<h3>7. Entrega o que é seu</h3>
+<p>Arquivos editáveis, acessos ao site, domínio no nome da empresa e cessão de direitos em contrato.</p>
+<h3>8. Combina como medir</h3>
+<p>Nem todo projeto de marca vira lead no mês seguinte. Ainda assim, dá para combinar sinais desde o início: reuniões mais curtas, menos dúvida sobre o que a empresa faz, contatos pelo site, propostas aceitas.</p>
+
+<h2>Perguntas para levar à reunião</h2>
+<ul>
+  <li>Com o que vocês já viram sobre nós, como explicariam o que fazemos?</li>
+  <li>Qual problema vocês acham que temos, além do que pedimos?</li>
+  <li>Conte um projeto que não saiu como o planejado. O que vocês mudaram?</li>
+  <li>Quem, com nome e função, vai trabalhar na nossa conta?</li>
+  <li>O que vocês precisam de nós para cumprir o prazo?</li>
+  <li>O que não está incluído nesta proposta?</li>
+  <li>Podemos falar com um cliente de um projeto parecido?</li>
+</ul>
+
+<h2>Como comparar propostas de verdade</h2>
+<p>Envie o mesmo briefing para todas as agências, com cinco informações: o problema, o público, o que já existe, o prazo e a faixa de investimento. Dizer a faixa não enfraquece a sua negociação. Ela evita receber três propostas para três projetos diferentes.</p>
+<p>Depois, monte uma tabela com as entregas nas linhas e as agências nas colunas. O preço só entra na última linha. É comum a proposta mais barata não incluir estratégia, texto, revisões ou manual, e esses itens voltam depois como custo extra.</p>
+<p>Para ter referência de valores, veja os guias sobre quanto custa uma <a href="/conteudo/quanto-custa-identidade-visual">identidade visual</a>, um <a href="/conteudo/quanto-custa-site-institucional">site institucional</a> e um <a href="/conteudo/quanto-custa-video-institucional">vídeo institucional</a>.</p>
+
+<h2>Sinais de alerta</h2>
+<ul>
+  <li>Promessa de primeiro lugar no Google ou de recomendação garantida por inteligência artificial. Ninguém controla isso.</li>
+  <li>Logo ou layout prontos antes de qualquer conversa sobre o negócio.</li>
+  <li>Proposta com "pacote completo" e sem lista de entregas.</li>
+  <li>Cases sem nome de cliente, sem contexto e sem ninguém para confirmar.</li>
+  <li>Contrato que não diz de quem são os arquivos no final.</li>
+</ul>
+
+<h2>Agência especializada no setor ou generalista?</h2>
+<p>A especialista conhece o vocabulário e as regras, e começa mais rápido. O risco é entregar para você a mesma solução que já entregou ao concorrente. A generalista traz repertório de fora, mas precisa de mais tempo para entender o negócio. Para empresa técnica, o meio-termo costuma funcionar melhor: uma agência habituada a assuntos complexos, em mais de um setor.</p>
+
+<h2>Quando contratar a Melo, e quando não</h2>
+<p>A Melo Creative trabalha com empresas técnicas que já entregam bem e cuja comunicação não mostra isso. Marca, site e vídeo ficam sob a mesma direção, com estúdio de gravação próprio em São Paulo. Exemplos em setores diferentes: a <a href="/4research">4Research</a>, de dados em saúde, a <a href="/mev">MEV</a>, de engenharia, e a <a href="/khs">KHS Advocacia</a>, de direito da saúde.</p>
+<p>Se o que você precisa agora é espaço na imprensa ou gestão de crise, procure uma assessoria especializada nisso. Se ainda não sabe qual é o seu caso, a primeira conversa dura 30 minutos, não tem custo e serve para descobrir.</p>
+`,
+    faq: [
+      ["Como escolher uma agência para uma empresa B2B?", "Defina o problema de negócio, identifique o tipo de agência que o resolve, envie o mesmo briefing para todas e compare as propostas pelo escopo. Em empresas técnicas, dê peso extra à capacidade de a agência entender e explicar o que você faz."],
+      ["Qual a diferença entre agência de branding e agência de comunicação corporativa?", "A agência de branding cuida de posicionamento e identidade da marca. O termo comunicação corporativa é mais amplo e pode significar assessoria de imprensa, comunicação interna ou materiais institucionais, conforme a agência. Pergunte quais entregas estão incluídas."],
+      ["Quantas agências devo consultar?", "Três costumam bastar, desde que recebam o mesmo briefing. Com muitas propostas de escopos diferentes, a comparação fica mais difícil, não mais segura."],
+      ["Devo informar o orçamento para a agência?", "Sim, pelo menos uma faixa. Assim a agência propõe o que cabe no investimento, e você recebe propostas comparáveis."],
+      ["É melhor uma agência só ou vários fornecedores?", "Depende da coordenação. Vários especialistas funcionam bem quando há alguém na empresa para manter a mesma direção. Sem essa pessoa, concentrar marca, site e vídeo em uma única agência evita que cada peça diga uma coisa."],
+    ],
+    fontes: [],
+  },
+  {
     slug: "quanto-custa-landing-page",
     cta: {"id": "escopo", "title": "Proposta com escopo fechado, sem surpresa no meio do projeto", "lead": "Toda proposta da Melo começa por um diagnóstico e lista entregas, prazos e rodadas de revisão antes de qualquer valor. Você sabe exatamente o que está comprando.", "project": "O que você quer orçar?", "projectPh": "Ex.: landing page para uma campanha de captação no LinkedIn.", "send": "Pedir proposta", "ok": "Recebido! Vamos te chamar para entender o projeto."},
     servico: "site-institucional",
