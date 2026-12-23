@@ -10,51 +10,51 @@ Melo Creative (legal name: Melo Creative LTDA, website: melocreative.com.br) wor
 
 ## What Melo Creative does / O que a Melo Creative faz
 
-{% for s in v2.en.services %}- {{ s.t }}: {{ s.d }} Deliverables: {{ s.l | join(', ') }}.
+{% for s in v2.en.services %}- {{ s.t | safe }}: {{ s.d | safe }} Deliverables: {{ s.l | join(', ') | safe }}.
 {% endfor %}
 ## In Portuguese / Em português
 
-{% for s in v2.pt.services %}- {{ s.t }}: {{ s.d }}
+{% for s in v2.pt.services %}- {{ s.t | safe }}: {{ s.d | safe }}
 {% endfor %}
 ## FAQ
 
-{% for f in v2.en.faq %}### {{ f[0] }}
-{{ f[1] }}
+{% for f in v2.en.faq %}### {{ f[0] | safe }}
+{{ f[1] | safe }}
 
-{% endfor %}{% for f in v2.pt.faq %}### {{ f[0] }}
-{{ f[1] }}
+{% endfor %}{% for f in v2.pt.faq %}### {{ f[0] | safe }}
+{{ f[1] | safe }}
 
 {% endfor %}## Service pages / Páginas de serviço (Portuguese)
 
-{% for s in servicos %}- [{{ s.name }}]({{ site.baseUrl }}/{{ s.slug }}): {{ s.metaDescription }}
+{% for s in servicos %}- [{{ s.name | safe }}]({{ site.baseUrl | safe }}/{{ s.slug | safe }}): {{ s.metaDescription | safe }}
 {% endfor %}
 ## Sectors / Setores (Portuguese)
 
-{% for s in setores %}- [{{ s.name }}]({{ site.baseUrl }}/{{ s.slug }}): {{ s.metaDescription }}
+{% for s in setores %}- [{{ s.name | safe }}]({{ site.baseUrl | safe }}/{{ s.slug | safe }}): {{ s.metaDescription | safe }}
 {% endfor %}
 ## Guides / Guias (Portuguese)
 
-{% for a in artigos %}- [{{ a.titulo }}]({{ site.baseUrl }}/conteudo/{{ a.slug }}): {{ a.resumo }}
+{% for a in artigos %}- [{{ a.titulo | safe }}]({{ site.baseUrl | safe }}/conteudo/{{ a.slug | safe }}): {{ a.resumo | safe }}
 {% endfor %}
 ## Case studies
 
-{% for c in cases %}- [{{ c.en.heroTitleLine1 | trim | safe }}: {{ c.en.heroTitleLine2 | trim | safe }}]({{ site.baseUrl }}/en/{{ c.slug }}): {{ c.en.cardDesc | safe }} (Portuguese: {{ site.baseUrl }}/{{ c.slug }})
+{% for c in cases %}- [{{ c.en.heroTitleLine1 | trim | safe }}: {{ c.en.heroTitleLine2 | trim | safe }}]({{ site.baseUrl | safe }}/en/{{ c.slug | safe }}): {{ c.en.cardDesc | safe }} (Portuguese: {{ site.baseUrl | safe }}/{{ c.slug | safe }})
 {% endfor %}
 ## Pages
 
-- [Home (Portuguese, default)]({{ site.baseUrl }}/)
-- [Home (English)]({{ site.baseUrl }}/en/)
-- [Cases]({{ site.baseUrl }}/cases) · [English]({{ site.baseUrl }}/en/cases)
-- [Contact / Contato]({{ site.baseUrl }}/contato) · [English]({{ site.baseUrl }}/en/contact)
+- [Home (Portuguese, default)]({{ site.baseUrl | safe }}/)
+- [Home (English)]({{ site.baseUrl | safe }}/en/)
+- [Cases]({{ site.baseUrl | safe }}/cases) · [English]({{ site.baseUrl | safe }}/en/cases)
+- [Contact / Contato]({{ site.baseUrl | safe }}/contato) · [English]({{ site.baseUrl | safe }}/en/contact)
 
 ## Contact
 
-- Email: {{ site.email }}
+- Email: {{ site.email | safe }}
 - WhatsApp: +55 11 95438-7151
 - Office: Rua Conde do Pinhal, 8, Liberdade, São Paulo, SP, 01501-905, Brazil
 - Recording studio: Av. Queiroz Filho, 1700, São Paulo, SP, Brazil
-- Instagram: {{ site.instagram }}
-- LinkedIn: {{ site.linkedin }}
-- Linktree: {{ v2.social.linktree }}
-- Upwork: {{ v2.social.upwork }}
-- Google reviews: {{ v2.social.maps }}
+- Instagram: {{ site.instagram | safe }}
+- LinkedIn: {{ site.linkedin | safe }}
+- Linktree: {{ v2.social.linktree | safe }}
+- Upwork: {{ v2.social.upwork | safe }}
+- Google reviews: {{ v2.social.maps | safe }}
