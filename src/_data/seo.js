@@ -9,7 +9,7 @@ const WEB = `${BASE}/#site`;
 
 const txt = {
   pt: {
-    desc: "Agência de comunicação corporativa em São Paulo que traduz autoridade técnica em autoridade de marca. Estratégia, marca, cultura, comunicação institucional, sites e audiovisual sob uma única direção, para empresas de saúde, tecnologia, direito, educação e indústria.",
+    desc: "Marca, site e vídeo para empresas B2B técnicas. Agência de comunicação corporativa em São Paulo que traduz autoridade técnica em autoridade de marca. Estratégia, marca, cultura, comunicação institucional, sites e audiovisual sob uma única direção, para empresas de saúde, tecnologia, direito, educação e indústria.",
     slogan: "Traduzimos autoridade técnica em autoridade de marca.",
     services: [
       ["Estratégia e posicionamento", "Diagnóstico de percepção, posicionamento, arquitetura de marca, plano de comunicação, mensagens-chave e metas."],
@@ -24,7 +24,7 @@ const txt = {
     contact: "Contato",
   },
   en: {
-    desc: "Corporate communications agency in São Paulo, Brazil, that turns technical authority into brand authority. Strategy, brand, culture, institutional communication, websites and film under one direction, for healthcare, technology, law, education and industrial companies.",
+    desc: "Branding, websites and film for technical B2B companies. Corporate communications agency in São Paulo, Brazil, that turns technical authority into brand authority. Strategy, brand, culture, institutional communication, websites and film under one direction, for healthcare, technology, law, education and industrial companies.",
     slogan: "We turn technical authority into brand authority.",
     services: [
       ["Strategy and positioning", "Perception audit, positioning, brand architecture, communication plan, key messages and goals."],
